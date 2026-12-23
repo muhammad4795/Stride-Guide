@@ -1,0 +1,42 @@
+# Environment files
+.env
+web/storage/*
+!web/storage/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+.env.*
+!.env.example
+*.key
+*.pem
+*.gpx
+*.tcx
+*.fit
+*.sql.gz
+*.sqlite*
+*.csv
+*.parquet
+*.zip
+node_modules/
+tmp/
+dataset/
+ml/results/
+output/

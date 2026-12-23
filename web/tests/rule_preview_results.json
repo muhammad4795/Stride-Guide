@@ -1,0 +1,618 @@
+{
+    "1:8:2": {
+        "policy_version": "experimental-heuristic-v0.4",
+        "status": "demonstration_only",
+        "input_state": "complete",
+        "context_state": "unverified",
+        "readiness_established": false,
+        "rule": "H5",
+        "direction": "Increase",
+        "affected_dimensions": [
+            "duration"
+        ],
+        "changes": {
+            "duration": "increase",
+            "intensity": "unchanged"
+        },
+        "action": "Longer than the selected run, at the same effort category.",
+        "explanation": "This demonstration assumes a suitable progression context and assigns longer duration to this sleep\/stress\/Low-effort combination. These inputs cannot establish a need or capacity to progress.",
+        "comparison": {
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "Low"
+        },
+        "optional_context": {
+            "average_heart_rate_bpm": null
+        },
+        "flags": {
+            "sleep_below_7": false,
+            "stress_at_least_8": false
+        },
+        "context_limitations": [
+            "Reference comparability and suitability are not established by these fields.",
+            "Illness, injury, return after a break, races and unusual conditions have no specified assessment gates.",
+            "Progression history and cumulative load are not assessed; repeated results are not a progression schedule."
+        ],
+        "warning": "Experimental demonstration, not validated training advice. Complete inputs do not establish readiness to exercise or progress. No amount, target minutes, HR zone or category step is prescribed.",
+        "reference": {
+            "id": "1",
+            "revision": 2,
+            "source": "polar",
+            "sport_type": "RUNNING",
+            "started_at": "2026-01-01T08:00:00+08:00",
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "Low",
+            "average_heart_rate_bpm": null,
+            "review_status": "confirmed"
+        },
+        "temporary_condition": {
+            "mode": "hypothetical",
+            "sleep_hours": 8,
+            "stress_level": 2,
+            "observed_at": "2026-11-13T08:00:00+08:00"
+        }
+    },
+    "1:6:8": {
+        "policy_version": "experimental-heuristic-v0.4",
+        "status": "demonstration_only",
+        "input_state": "complete",
+        "context_state": "unverified",
+        "readiness_established": false,
+        "rule": "H1",
+        "direction": "Reduce",
+        "affected_dimensions": [
+            "duration"
+        ],
+        "changes": {
+            "duration": "reduce",
+            "intensity": "unchanged"
+        },
+        "action": "Shorter than the selected run, at the same effort category.",
+        "explanation": "Both project condition flags apply. Low has no lower category, so this convention shortens the comparison run.",
+        "comparison": {
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "Low"
+        },
+        "optional_context": {
+            "average_heart_rate_bpm": null
+        },
+        "flags": {
+            "sleep_below_7": true,
+            "stress_at_least_8": true
+        },
+        "context_limitations": [
+            "Reference comparability and suitability are not established by these fields.",
+            "Illness, injury, return after a break, races and unusual conditions have no specified assessment gates.",
+            "Progression history and cumulative load are not assessed; repeated results are not a progression schedule."
+        ],
+        "warning": "Experimental demonstration, not validated training advice. Complete inputs do not establish readiness to exercise or progress. No amount, target minutes, HR zone or category step is prescribed.",
+        "reference": {
+            "id": "1",
+            "revision": 2,
+            "source": "polar",
+            "sport_type": "RUNNING",
+            "started_at": "2026-01-01T08:00:00+08:00",
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "Low",
+            "average_heart_rate_bpm": null,
+            "review_status": "confirmed"
+        },
+        "temporary_condition": {
+            "mode": "hypothetical",
+            "sleep_hours": 6,
+            "stress_level": 8,
+            "observed_at": "2026-11-13T08:00:00+08:00"
+        }
+    },
+    "1:8:5": {
+        "policy_version": "experimental-heuristic-v0.4",
+        "status": "demonstration_only",
+        "input_state": "complete",
+        "context_state": "unverified",
+        "readiness_established": false,
+        "rule": "H6",
+        "direction": "Maintain",
+        "affected_dimensions": [],
+        "changes": {
+            "duration": "unchanged",
+            "intensity": "unchanged"
+        },
+        "action": "Same duration and effort category as the selected run.",
+        "explanation": "This stress band uses an explicit hold convention. It does not establish that repeating the run is optimal.",
+        "comparison": {
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "Low"
+        },
+        "optional_context": {
+            "average_heart_rate_bpm": null
+        },
+        "flags": {
+            "sleep_below_7": false,
+            "stress_at_least_8": false
+        },
+        "context_limitations": [
+            "Reference comparability and suitability are not established by these fields.",
+            "Illness, injury, return after a break, races and unusual conditions have no specified assessment gates.",
+            "Progression history and cumulative load are not assessed; repeated results are not a progression schedule."
+        ],
+        "warning": "Experimental demonstration, not validated training advice. Complete inputs do not establish readiness to exercise or progress. No amount, target minutes, HR zone or category step is prescribed.",
+        "reference": {
+            "id": "1",
+            "revision": 2,
+            "source": "polar",
+            "sport_type": "RUNNING",
+            "started_at": "2026-01-01T08:00:00+08:00",
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "Low",
+            "average_heart_rate_bpm": null,
+            "review_status": "confirmed"
+        },
+        "temporary_condition": {
+            "mode": "hypothetical",
+            "sleep_hours": 8,
+            "stress_level": 5,
+            "observed_at": "2026-11-13T08:00:00+08:00"
+        }
+    },
+    "1:6:5": {
+        "policy_version": "experimental-heuristic-v0.4",
+        "status": "demonstration_only",
+        "input_state": "complete",
+        "context_state": "unverified",
+        "readiness_established": false,
+        "rule": "H3",
+        "direction": "Reduce",
+        "affected_dimensions": [
+            "duration"
+        ],
+        "changes": {
+            "duration": "reduce",
+            "intensity": "unchanged"
+        },
+        "action": "Shorter than the selected run, at the same effort category.",
+        "explanation": "One project condition flag applies. This convention changes duration without treating Medium effort itself as excessive.",
+        "comparison": {
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "Low"
+        },
+        "optional_context": {
+            "average_heart_rate_bpm": null
+        },
+        "flags": {
+            "sleep_below_7": true,
+            "stress_at_least_8": false
+        },
+        "context_limitations": [
+            "Reference comparability and suitability are not established by these fields.",
+            "Illness, injury, return after a break, races and unusual conditions have no specified assessment gates.",
+            "Progression history and cumulative load are not assessed; repeated results are not a progression schedule."
+        ],
+        "warning": "Experimental demonstration, not validated training advice. Complete inputs do not establish readiness to exercise or progress. No amount, target minutes, HR zone or category step is prescribed.",
+        "reference": {
+            "id": "1",
+            "revision": 2,
+            "source": "polar",
+            "sport_type": "RUNNING",
+            "started_at": "2026-01-01T08:00:00+08:00",
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "Low",
+            "average_heart_rate_bpm": null,
+            "review_status": "confirmed"
+        },
+        "temporary_condition": {
+            "mode": "hypothetical",
+            "sleep_hours": 6,
+            "stress_level": 5,
+            "observed_at": "2026-11-13T08:00:00+08:00"
+        }
+    },
+    "2:8:2": {
+        "policy_version": "experimental-heuristic-v0.4",
+        "status": "demonstration_only",
+        "input_state": "complete",
+        "context_state": "unverified",
+        "readiness_established": false,
+        "rule": "H7",
+        "direction": "Maintain",
+        "affected_dimensions": [],
+        "changes": {
+            "duration": "unchanged",
+            "intensity": "unchanged"
+        },
+        "action": "Same duration and effort category as the selected run.",
+        "explanation": "Medium and High references use an explicit no-progression convention. This is not a finding of recovery or permission for consecutive hard sessions.",
+        "comparison": {
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "Medium"
+        },
+        "optional_context": {
+            "average_heart_rate_bpm": null
+        },
+        "flags": {
+            "sleep_below_7": false,
+            "stress_at_least_8": false
+        },
+        "context_limitations": [
+            "Reference comparability and suitability are not established by these fields.",
+            "Illness, injury, return after a break, races and unusual conditions have no specified assessment gates.",
+            "Progression history and cumulative load are not assessed; repeated results are not a progression schedule."
+        ],
+        "warning": "Experimental demonstration, not validated training advice. Complete inputs do not establish readiness to exercise or progress. No amount, target minutes, HR zone or category step is prescribed.",
+        "reference": {
+            "id": "2",
+            "revision": 2,
+            "source": "polar",
+            "sport_type": "RUNNING",
+            "started_at": "2026-01-01T08:00:00+08:00",
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "Medium",
+            "average_heart_rate_bpm": null,
+            "review_status": "confirmed"
+        },
+        "temporary_condition": {
+            "mode": "hypothetical",
+            "sleep_hours": 8,
+            "stress_level": 2,
+            "observed_at": "2026-11-13T08:00:00+08:00"
+        }
+    },
+    "2:6:8": {
+        "policy_version": "experimental-heuristic-v0.4",
+        "status": "demonstration_only",
+        "input_state": "complete",
+        "context_state": "unverified",
+        "readiness_established": false,
+        "rule": "H2",
+        "direction": "Reduce",
+        "affected_dimensions": [
+            "duration",
+            "intensity"
+        ],
+        "changes": {
+            "duration": "reduce",
+            "intensity": "reduce"
+        },
+        "action": "Shorter than the selected run, at a lower effort category.",
+        "explanation": "Both project condition flags apply; the convention reduces both duration and effort.",
+        "comparison": {
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "Medium"
+        },
+        "optional_context": {
+            "average_heart_rate_bpm": null
+        },
+        "flags": {
+            "sleep_below_7": true,
+            "stress_at_least_8": true
+        },
+        "context_limitations": [
+            "Reference comparability and suitability are not established by these fields.",
+            "Illness, injury, return after a break, races and unusual conditions have no specified assessment gates.",
+            "Progression history and cumulative load are not assessed; repeated results are not a progression schedule."
+        ],
+        "warning": "Experimental demonstration, not validated training advice. Complete inputs do not establish readiness to exercise or progress. No amount, target minutes, HR zone or category step is prescribed.",
+        "reference": {
+            "id": "2",
+            "revision": 2,
+            "source": "polar",
+            "sport_type": "RUNNING",
+            "started_at": "2026-01-01T08:00:00+08:00",
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "Medium",
+            "average_heart_rate_bpm": null,
+            "review_status": "confirmed"
+        },
+        "temporary_condition": {
+            "mode": "hypothetical",
+            "sleep_hours": 6,
+            "stress_level": 8,
+            "observed_at": "2026-11-13T08:00:00+08:00"
+        }
+    },
+    "2:8:5": {
+        "policy_version": "experimental-heuristic-v0.4",
+        "status": "demonstration_only",
+        "input_state": "complete",
+        "context_state": "unverified",
+        "readiness_established": false,
+        "rule": "H7",
+        "direction": "Maintain",
+        "affected_dimensions": [],
+        "changes": {
+            "duration": "unchanged",
+            "intensity": "unchanged"
+        },
+        "action": "Same duration and effort category as the selected run.",
+        "explanation": "Medium and High references use an explicit no-progression convention. This is not a finding of recovery or permission for consecutive hard sessions.",
+        "comparison": {
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "Medium"
+        },
+        "optional_context": {
+            "average_heart_rate_bpm": null
+        },
+        "flags": {
+            "sleep_below_7": false,
+            "stress_at_least_8": false
+        },
+        "context_limitations": [
+            "Reference comparability and suitability are not established by these fields.",
+            "Illness, injury, return after a break, races and unusual conditions have no specified assessment gates.",
+            "Progression history and cumulative load are not assessed; repeated results are not a progression schedule."
+        ],
+        "warning": "Experimental demonstration, not validated training advice. Complete inputs do not establish readiness to exercise or progress. No amount, target minutes, HR zone or category step is prescribed.",
+        "reference": {
+            "id": "2",
+            "revision": 2,
+            "source": "polar",
+            "sport_type": "RUNNING",
+            "started_at": "2026-01-01T08:00:00+08:00",
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "Medium",
+            "average_heart_rate_bpm": null,
+            "review_status": "confirmed"
+        },
+        "temporary_condition": {
+            "mode": "hypothetical",
+            "sleep_hours": 8,
+            "stress_level": 5,
+            "observed_at": "2026-11-13T08:00:00+08:00"
+        }
+    },
+    "2:6:5": {
+        "policy_version": "experimental-heuristic-v0.4",
+        "status": "demonstration_only",
+        "input_state": "complete",
+        "context_state": "unverified",
+        "readiness_established": false,
+        "rule": "H3",
+        "direction": "Reduce",
+        "affected_dimensions": [
+            "duration"
+        ],
+        "changes": {
+            "duration": "reduce",
+            "intensity": "unchanged"
+        },
+        "action": "Shorter than the selected run, at the same effort category.",
+        "explanation": "One project condition flag applies. This convention changes duration without treating Medium effort itself as excessive.",
+        "comparison": {
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "Medium"
+        },
+        "optional_context": {
+            "average_heart_rate_bpm": null
+        },
+        "flags": {
+            "sleep_below_7": true,
+            "stress_at_least_8": false
+        },
+        "context_limitations": [
+            "Reference comparability and suitability are not established by these fields.",
+            "Illness, injury, return after a break, races and unusual conditions have no specified assessment gates.",
+            "Progression history and cumulative load are not assessed; repeated results are not a progression schedule."
+        ],
+        "warning": "Experimental demonstration, not validated training advice. Complete inputs do not establish readiness to exercise or progress. No amount, target minutes, HR zone or category step is prescribed.",
+        "reference": {
+            "id": "2",
+            "revision": 2,
+            "source": "polar",
+            "sport_type": "RUNNING",
+            "started_at": "2026-01-01T08:00:00+08:00",
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "Medium",
+            "average_heart_rate_bpm": null,
+            "review_status": "confirmed"
+        },
+        "temporary_condition": {
+            "mode": "hypothetical",
+            "sleep_hours": 6,
+            "stress_level": 5,
+            "observed_at": "2026-11-13T08:00:00+08:00"
+        }
+    },
+    "3:8:2": {
+        "policy_version": "experimental-heuristic-v0.4",
+        "status": "demonstration_only",
+        "input_state": "complete",
+        "context_state": "unverified",
+        "readiness_established": false,
+        "rule": "H7",
+        "direction": "Maintain",
+        "affected_dimensions": [],
+        "changes": {
+            "duration": "unchanged",
+            "intensity": "unchanged"
+        },
+        "action": "Same duration and effort category as the selected run.",
+        "explanation": "Medium and High references use an explicit no-progression convention. This is not a finding of recovery or permission for consecutive hard sessions.",
+        "comparison": {
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "High"
+        },
+        "optional_context": {
+            "average_heart_rate_bpm": null
+        },
+        "flags": {
+            "sleep_below_7": false,
+            "stress_at_least_8": false
+        },
+        "context_limitations": [
+            "Reference comparability and suitability are not established by these fields.",
+            "Illness, injury, return after a break, races and unusual conditions have no specified assessment gates.",
+            "Progression history and cumulative load are not assessed; repeated results are not a progression schedule."
+        ],
+        "warning": "Experimental demonstration, not validated training advice. Complete inputs do not establish readiness to exercise or progress. No amount, target minutes, HR zone or category step is prescribed.",
+        "reference": {
+            "id": "3",
+            "revision": 2,
+            "source": "polar",
+            "sport_type": "RUNNING",
+            "started_at": "2026-01-01T08:00:00+08:00",
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "High",
+            "average_heart_rate_bpm": null,
+            "review_status": "confirmed"
+        },
+        "temporary_condition": {
+            "mode": "hypothetical",
+            "sleep_hours": 8,
+            "stress_level": 2,
+            "observed_at": "2026-11-13T08:00:00+08:00"
+        }
+    },
+    "3:6:8": {
+        "policy_version": "experimental-heuristic-v0.4",
+        "status": "demonstration_only",
+        "input_state": "complete",
+        "context_state": "unverified",
+        "readiness_established": false,
+        "rule": "H2",
+        "direction": "Reduce",
+        "affected_dimensions": [
+            "duration",
+            "intensity"
+        ],
+        "changes": {
+            "duration": "reduce",
+            "intensity": "reduce"
+        },
+        "action": "Shorter than the selected run, at a lower effort category.",
+        "explanation": "Both project condition flags apply; the convention reduces both duration and effort.",
+        "comparison": {
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "High"
+        },
+        "optional_context": {
+            "average_heart_rate_bpm": null
+        },
+        "flags": {
+            "sleep_below_7": true,
+            "stress_at_least_8": true
+        },
+        "context_limitations": [
+            "Reference comparability and suitability are not established by these fields.",
+            "Illness, injury, return after a break, races and unusual conditions have no specified assessment gates.",
+            "Progression history and cumulative load are not assessed; repeated results are not a progression schedule."
+        ],
+        "warning": "Experimental demonstration, not validated training advice. Complete inputs do not establish readiness to exercise or progress. No amount, target minutes, HR zone or category step is prescribed.",
+        "reference": {
+            "id": "3",
+            "revision": 2,
+            "source": "polar",
+            "sport_type": "RUNNING",
+            "started_at": "2026-01-01T08:00:00+08:00",
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "High",
+            "average_heart_rate_bpm": null,
+            "review_status": "confirmed"
+        },
+        "temporary_condition": {
+            "mode": "hypothetical",
+            "sleep_hours": 6,
+            "stress_level": 8,
+            "observed_at": "2026-11-13T08:00:00+08:00"
+        }
+    },
+    "3:8:5": {
+        "policy_version": "experimental-heuristic-v0.4",
+        "status": "demonstration_only",
+        "input_state": "complete",
+        "context_state": "unverified",
+        "readiness_established": false,
+        "rule": "H7",
+        "direction": "Maintain",
+        "affected_dimensions": [],
+        "changes": {
+            "duration": "unchanged",
+            "intensity": "unchanged"
+        },
+        "action": "Same duration and effort category as the selected run.",
+        "explanation": "Medium and High references use an explicit no-progression convention. This is not a finding of recovery or permission for consecutive hard sessions.",
+        "comparison": {
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "High"
+        },
+        "optional_context": {
+            "average_heart_rate_bpm": null
+        },
+        "flags": {
+            "sleep_below_7": false,
+            "stress_at_least_8": false
+        },
+        "context_limitations": [
+            "Reference comparability and suitability are not established by these fields.",
+            "Illness, injury, return after a break, races and unusual conditions have no specified assessment gates.",
+            "Progression history and cumulative load are not assessed; repeated results are not a progression schedule."
+        ],
+        "warning": "Experimental demonstration, not validated training advice. Complete inputs do not establish readiness to exercise or progress. No amount, target minutes, HR zone or category step is prescribed.",
+        "reference": {
+            "id": "3",
+            "revision": 2,
+            "source": "polar",
+            "sport_type": "RUNNING",
+            "started_at": "2026-01-01T08:00:00+08:00",
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "High",
+            "average_heart_rate_bpm": null,
+            "review_status": "confirmed"
+        },
+        "temporary_condition": {
+            "mode": "hypothetical",
+            "sleep_hours": 8,
+            "stress_level": 5,
+            "observed_at": "2026-11-13T08:00:00+08:00"
+        }
+    },
+    "3:6:5": {
+        "policy_version": "experimental-heuristic-v0.4",
+        "status": "demonstration_only",
+        "input_state": "complete",
+        "context_state": "unverified",
+        "readiness_established": false,
+        "rule": "H4",
+        "direction": "Reduce",
+        "affected_dimensions": [
+            "intensity"
+        ],
+        "changes": {
+            "duration": "unchanged",
+            "intensity": "reduce"
+        },
+        "action": "Same duration as the selected run, at a lower effort category.",
+        "explanation": "One project condition flag applies. For a High reference, this convention prioritises lower effort; High is not inherently inappropriate.",
+        "comparison": {
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "High"
+        },
+        "optional_context": {
+            "average_heart_rate_bpm": null
+        },
+        "flags": {
+            "sleep_below_7": true,
+            "stress_at_least_8": false
+        },
+        "context_limitations": [
+            "Reference comparability and suitability are not established by these fields.",
+            "Illness, injury, return after a break, races and unusual conditions have no specified assessment gates.",
+            "Progression history and cumulative load are not assessed; repeated results are not a progression schedule."
+        ],
+        "warning": "Experimental demonstration, not validated training advice. Complete inputs do not establish readiness to exercise or progress. No amount, target minutes, HR zone or category step is prescribed.",
+        "reference": {
+            "id": "3",
+            "revision": 2,
+            "source": "polar",
+            "sport_type": "RUNNING",
+            "started_at": "2026-01-01T08:00:00+08:00",
+            "duration_seconds": 1680.251,
+            "exercise_intensity": "High",
+            "average_heart_rate_bpm": null,
+            "review_status": "confirmed"
+        },
+        "temporary_condition": {
+            "mode": "hypothetical",
+            "sleep_hours": 6,
+            "stress_level": 5,
+            "observed_at": "2026-11-13T08:00:00+08:00"
+        }
+    }
+}

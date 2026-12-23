@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Two forward-leaning lanes form an open S: a compact stride symbol. -->
+  <path d="M55 12H31C23 12 18 15 14 22L8 33H34L29 42H14L8 52H31C39 52 44 48 48 41L55 29H29L34 22H49Z" fill="#176b54"/>
+</svg>

@@ -1,0 +1,8 @@
+.profile-card { max-width:760px; padding:28px; }
+.profile-snapshot { display:grid; grid-template-columns:1fr 1.5fr; gap:24px; margin:0 0 28px; padding-bottom:24px; border-bottom:1px solid var(--line); }
+.profile-snapshot dt { color:var(--muted); font-size:.9rem; }
+.profile-snapshot dd { margin:8px 0 0; font-size:1.1rem; }
+#profile-form { padding:0; }
+#profile-age { max-width:220px; }
+#profile-status { min-height:1.5em; margin-top:22px; }
+@media(max-width:600px) { .profile-card { padding:22px; }.profile-snapshot { grid-template-columns:1fr; gap:18px; }#profile-form .polar-actions { flex-wrap:wrap; } }

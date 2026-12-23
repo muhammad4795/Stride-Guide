@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "model_id": "flags_rf_v1",
+  "policy": "experimental-heuristic-v0.4",
+  "policy_sha256": "170bc86df0ff2117ec6e78d99b3db3d9a1427156284c90e5abd8bbabdd6d4ecc",
+  "bundle_sha256": "6478e6478b58f84bd0e364b8654de09ae4ba44970aa890235a086ff7709e1cfc",
+  "transformer_sha256": "b4926952fdc74249e73dae73b9e5e0a8f551a64a1d9fe2b8ece20628e0a9073b",
+  "features": [
+    "hours_sleep",
+    "stress_level",
+    "intensity"
+  ],
+  "classes": [
+    "Increase",
+    "Maintain",
+    "Reduce"
+  ],
+  "python": "3.12.16",
+  "source": "ml/results/h1_h7_flags_v1/flags_rf.joblib",
+  "preprocessing": "ExactPolicyFlags then fitted ColumnTransformer and OneHotEncoder embedded in the verified bundle"
+}

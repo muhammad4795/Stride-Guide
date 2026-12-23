@@ -1,0 +1,13 @@
+.demo-main { max-width: 880px; padding: 36px 20px 64px; margin: auto; }
+.demo-main h1 { font-size: clamp(1.8rem, 5vw, 2.7rem); line-height: 1.15; letter-spacing: -.035em; }
+.demo-body { padding: 24px; }
+.demo-body label { display: block; font-weight: 750; margin-bottom: 8px; }
+.demo-body select { width: 100%; min-height: 48px; padding: 10px; font: inherit; border: 1px solid var(--muted); border-radius: 8px; background: white; }
+.demo-body select:focus-visible { outline: 3px solid var(--green-700); outline-offset: 3px; }
+#sample-values { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 16px; background: var(--cream-50); border-radius: 12px; }
+#sample-values dd { margin: 0; font-weight: 750; text-align: right; }
+.demo-result, .demo-main details { margin-top: 24px; }
+.demo-main summary { cursor: pointer; font-weight: 700; }
+#result-action { font-size: 1.2rem; font-weight: 750; color: var(--green-700); }
+#demo-status { overflow-wrap: anywhere; }
+@media(max-width: 520px) { .topbar { height: auto; min-height: 70px; flex-wrap: wrap; gap: 8px; padding-block: 12px; } .demo-body .button { width: 100%; margin-top: 8px; } }

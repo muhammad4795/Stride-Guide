@@ -1,0 +1,48 @@
+{
+  "contract": {
+    "schema": 1,
+    "model_id": "flags_rf_v1",
+    "policy": "experimental-heuristic-v0.4"
+  },
+  "worker": "ff181cf91f8a3e45c4f5a646e3152d9f84255345241919ceacc034acec7e1e60",
+  "model": "6478e6478b58f84bd0e364b8654de09ae4ba44970aa890235a086ff7709e1cfc",
+  "suites": {
+    "all_18_states": {
+      "rows": 18,
+      "mismatches": 0,
+      "increase_instead_of_reduce": 0,
+      "median_ms": 12.07665000401903,
+      "p95_ms": null,
+      "max_ms": 15.931099973386154,
+      "fixture_sha256": "b9eedeab90407a8ae37927020fed731e2c2b7403e624e10b03fca0c88f88fd8f"
+    },
+    "previous_boundary_predictions": {
+      "rows": 810,
+      "mismatches": 0,
+      "increase_instead_of_reduce": 0,
+      "median_ms": 10.480450000613928,
+      "p95_ms": 12.578990004840307,
+      "max_ms": 19.270699995104223,
+      "fixture_sha256": "b77d12d487f5e8b3fb64f7ec8bdedd1bfb4c628086c4ab94359e20cd080cf793"
+    },
+    "extended_boundary_predictions": {
+      "rows": 2700,
+      "mismatches": 0,
+      "increase_instead_of_reduce": 0,
+      "median_ms": 10.85210002202075,
+      "p95_ms": 17.28674499609042,
+      "max_ms": 25.125799991656095,
+      "fixture_sha256": "7f53ff5c4209531b97b0dd1443cd0d46f2bda7bb12cfd3388a0e73bb951ed76b"
+    },
+    "test_predictions": {
+      "rows": 13236,
+      "mismatches": 0,
+      "increase_instead_of_reduce": 0,
+      "median_ms": 10.466600011568516,
+      "p95_ms": 14.502270003140438,
+      "max_ms": 51.61049999878742,
+      "fixture_sha256": "f368f38d44b914454ab360ee5d5e6bdef1df2fa0859e5571509b06e9b848f82b"
+    }
+  },
+  "verified_research_files": 20
+}

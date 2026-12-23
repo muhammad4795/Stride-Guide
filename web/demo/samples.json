@@ -1,0 +1,10 @@
+[
+  {"id":"sample-1","name":"Sample 1","hours_sleep":8,"stress_level":2,"duration_seconds":2400,"intensity":"Low","avg_heart_rate":110},
+  {"id":"sample-2","name":"Sample 2","hours_sleep":8,"stress_level":5,"duration_seconds":3600,"intensity":"Low","avg_heart_rate":115},
+  {"id":"sample-3","name":"Sample 3","hours_sleep":6,"stress_level":8,"duration_seconds":2400,"intensity":"Low","avg_heart_rate":110},
+  {"id":"sample-4","name":"Sample 4","hours_sleep":8,"stress_level":8,"duration_seconds":2400,"intensity":"High","avg_heart_rate":150},
+  {"id":"sample-5","name":"Sample 5","hours_sleep":6,"stress_level":5,"duration_seconds":6600,"intensity":"High","avg_heart_rate":170},
+  {"id":"sample-6","name":"Sample 6","hours_sleep":8,"stress_level":8,"duration_seconds":3000,"intensity":"Low","avg_heart_rate":130},
+  {"id":"sample-7","name":"Sample 7","hours_sleep":6,"stress_level":5,"duration_seconds":2400,"intensity":"Low","avg_heart_rate":110},
+  {"id":"sample-missing","name":"Incomplete sample · missing heart rate","hours_sleep":8,"stress_level":2,"duration_seconds":2400,"intensity":"Low","avg_heart_rate":null}
+]

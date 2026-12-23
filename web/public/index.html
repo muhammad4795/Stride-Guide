@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Keep your runs, effort and daily check-ins together with Stride Guide.">
+  <title>Stride Guide</title>
+  <script src="/assets/js/appearance.js?v=20261201"></script>
+  <link rel="stylesheet" href="/assets/css/app.css?v=20261113-run-copy">
+  <script src="/assets/js/age-input.js?v=20261208" defer></script><script src="/assets/js/app.js?v=20261208-edit" defer></script>
+  <script src="/assets/js/workout-days.js?v=20261112-1" defer></script>
+  <script src="/assets/js/run-reference.js?v=20261120-manual" defer></script>
+  <script src="/assets/js/records.js?v=20261201-journal" defer></script>
+  <script src="/assets/js/polar-auto.js?v=20261113-run-copy" defer></script>
+  <script src="/assets/js/polar-controls.js?v=20261201-compact" defer></script>
+  <script src="/assets/js/polar-status.js?v=20261113-run-copy" defer></script>
+<link rel="stylesheet" href="/assets/css/rule-test.css?v=20261127-flow"><script src="/assets/js/insights.js?v=034" defer></script><script src="/assets/js/rule-test.js?v=035" defer></script><link rel="stylesheet" href="/assets/css/experience.css?v=20261120-editorial"><script src="/assets/js/experience.js?v=20261201-motion" defer></script><link rel="stylesheet" href="/assets/css/analytics.css?v=20261130-line"><script src="/assets/js/running-activity.js?v=034" defer></script><script src="/assets/js/analytics.js?v=034" defer></script><link rel="stylesheet" href="/assets/css/getting-started.css?v=20261201"><script src="/assets/js/getting-started.js?v=20261201-journal" defer></script><link rel="stylesheet" href="/assets/css/appearance.css?v=20261201"><link rel="stylesheet" href="/assets/css/journal.css?v=20261201"><script src="/assets/js/dashboard-activity.js?v=20261201" defer></script><link rel="stylesheet" href="/assets/css/profile.css?v=20261208"><script src="/assets/js/profile.js?v=20261208-edit" defer></script><link rel="stylesheet" href="/assets/css/insights.css?v=034">
+  <link rel="stylesheet" href="/assets/css/stride.css?v=7">
+  <script src="/assets/js/stride.js?v=4" defer></script>
+  <script src="/assets/js/motion-check.js" defer></script>
+<link rel="stylesheet" href="/assets/css/training.css?v=1"><script defer src="/assets/js/training.js?v=1"></script></head>
+<body>
+  <a class="skip-link" href="#home-content">Skip to main content</a>
+
+  <div id="home-view">
+<header class="film-nav">
+<a class="word" href="#home"><img src="/assets/images/stride-guide-mark.svg" alt="">Stride Guide</a>
+<nav aria-label="Welcome"><a href="#login">Log in</a><a class="pill" href="#register">Register <span>↗</span></a></nav>
+</header>
+<main id="home-content" tabindex="-1">
+<section class="opening" aria-label="Stride Guide">
+<div class="pin">
+<div class="lanes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<div class="aperture"><img src="/assets/images/run-motion-hd.svg" alt="Illustrated running track in the hills" fetchpriority="high"></div>
+<h1 class="headline"><span>Find your</span> <em>stride.</em></h1>
+<div class="intro-foot"><p>Your running journal.<br>From the last run to the next.</p><button type="button" id="photo-motion" hidden>Enable photo zoom</button><a href="#about" class="scroll-cue">Scroll to explore <span>↓</span></a></div>
+<div class="opening-end"><small>Stride Guide &nbsp; / &nbsp; Running journal</small><h2>Every run<br>has a story.</h2></div>
+</div>
+</section>
+<section class="chapters" id="about" aria-label="How Stride Guide works">
+<div class="frames" aria-hidden="true"><div><img src="/assets/images/run-preparation-hd.svg" alt=""></div><div><img src="/assets/images/run-track-hd.svg" alt=""></div><div><img src="/assets/images/run-overhead-hd.svg" alt=""></div></div>
+<div class="script">
+<article><small>01 &nbsp; / &nbsp; Run tracking</small><h2>Start with<br><em>one run.</em></h2><p>Import from Polar or log a run by hand. Record the duration and how hard it felt.</p></article>
+<article><small>02 &nbsp; / &nbsp; Daily check-in</small><h2>How was<br><em>your day?</em></h2><p>Bring today’s sleep and stress into the picture alongside a run you choose.</p></article>
+<article><small>03 &nbsp; / &nbsp; Experimental recommendation</small><h2>Plan your<br><em>next run.</em></h2><p>See how duration and effort could change for a comparable run, with a reason for each suggestion.</p><p class="caution">Experimental guidance only. It cannot establish readiness to exercise.</p></article>
+</div>
+</section>
+<section class="outlook"><div class="wide-photo"><img class="landscape" src="/assets/images/run-together-hd.svg" alt="Illustrated running track in the hills"></div>
+<div><small>04 &nbsp; / &nbsp; Analytics</small><h2>Look back.<br><em>See the pattern.</em></h2><p>Follow your weekly minutes, compare heart rate across similar runs and revisit saved assessments.</p></div></section>
+<section class="finish"><h2>On your <em>mark.</em></h2><div><a class="pill" href="#register">Create account <span>↗</span></a><a href="#login">Log in</a></div></section>
+</main></div>
+<div id="boot-screen" class="boot-screen" role="status" aria-live="polite" hidden>
+    <span class="spinner" aria-hidden="true"></span>
+    <p>Preparing your dashboard…</p>
+  </div>
+
+  <main id="auth-view" class="auth-layout" hidden>
+    <section class="auth-intro" aria-labelledby="welcome-title">
+      <div class="brand brand--light">
+        <span class="brand-mark" aria-hidden="true">SG</span>
+        <span>Stride Guide</span>
+      </div>
+      <div class="auth-copy">
+        <p class="eyebrow">Your running journal</p>
+        <h1 id="welcome-title">A clearer view of your training day.</h1>
+        <p>Record your runs, reflect on your effort and keep up with your daily check-ins.</p>
+      </div>
+      <div class="auth-note">
+        <span class="status-dot" aria-hidden="true"></span>
+        <p><strong>Pick up where you left off</strong><br>Your saved runs and check-ins are here when you need them.</p>
+      </div>
+    </section>
+
+    <section class="auth-panel" aria-labelledby="auth-heading">
+      <div class="auth-card">
+        <a class="auth-back" href="#home">← Back to home</a>
+        <p class="mobile-brand">Stride Guide</p>
+        <div class="auth-tabs" role="tablist" aria-label="Account access">
+          <button id="login-tab" class="auth-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="login-panel">Log in</button>
+          <button id="register-tab" class="auth-tab" type="button" role="tab" aria-selected="false" aria-controls="register-panel">Create account</button>
+        </div>
+
+        <div id="auth-alert" class="alert alert--error" role="alert" hidden></div>
+
+        <div id="login-panel" role="tabpanel" aria-labelledby="login-tab">
+          <div class="form-heading">
+            <p class="eyebrow">Welcome back</p>
+            <h2 id="auth-heading">Log in to continue</h2>
+          </div>
+          <form id="login-form" novalidate>
+            <div class="field" data-field="email">
+              <label for="login-email">Email address</label>
+              <input id="login-email" name="email" type="email" autocomplete="email" required maxlength="254">
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+            <div class="field" data-field="password">
+              <label for="login-password">Password</label>
+              <input id="login-password" name="password" type="password" autocomplete="current-password" required maxlength="72">
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+            <button class="button button--primary button--full" type="submit">Log in</button>
+          </form>
+        </div>
+
+        <div id="register-panel" role="tabpanel" aria-labelledby="register-tab" hidden>
+          <div class="form-heading">
+            <p class="eyebrow">Get started</p>
+            <h2>Create your account</h2>
+            <p>Your account uses Malaysia time by default.</p>
+          </div>
+          <form id="register-form" novalidate>
+            <div class="field" data-field="display_name">
+              <label for="register-name">Display name</label>
+              <input id="register-name" name="display_name" type="text" autocomplete="name" required maxlength="100">
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+            <div class="field" data-field="email">
+              <label for="register-email">Email address</label>
+              <input id="register-email" name="email" type="email" autocomplete="email" required maxlength="254">
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+            <div class="field" data-field="password">
+              <label for="register-password">Password</label>
+              <input id="register-password" name="password" type="password" autocomplete="new-password" required minlength="12" maxlength="72" aria-describedby="password-help">
+              <p id="password-help" class="field-help">Use 12–72 characters. Spaces are kept.</p>
+              <p class="field-error" aria-live="polite"></p>
+            </div>
+            <div class="field" data-field="age"><label for="register-age">Age (completed years)</label><input id="register-age" name="age" type="text" inputmode="numeric" autocomplete="off" aria-describedby="register-age-help register-age-error"><p id="register-age-help" class="field-help">Optional profile information. Age does not currently affect recommendations.</p><p id="register-age-error" class="field-error" aria-live="polite"></p></div>
+            <button class="button button--primary button--full" type="submit">Create account</button>
+          </form>
+        </div>
+      </div>
+      <p class="auth-footer">Stride Guide · Your running journal</p>
+    </section>
+  </main>
+
+  <div id="app-view" class="app-shell" hidden>
+    
+
+    <div class="app-layout">
+      
+
+      <main id="main-content" class="content" tabindex="-1">
+<section id="profile-page" data-page="profile" hidden aria-labelledby="profile-title">
+<header class="page-heading"><div><p class="eyebrow">Your account</p><h1 id="profile-title">Profile</h1><p>Optional profile information. Age does not currently affect recommendations.</p></div><a href="#dashboard">Back to dashboard</a></header>
+<div class="form-card profile-card"><form id="profile-form" novalidate>
+<div class="field"><label for="profile-name">Display name</label><input id="profile-name" type="text" autocomplete="nickname" aria-describedby="profile-name-error" disabled><p id="profile-name-error" class="field-error" aria-live="polite"></p></div>
+<div class="field"><label for="profile-email">Email</label><input id="profile-email" type="email" readonly aria-describedby="profile-email-help"><p id="profile-email-help" class="field-help">Your sign-in email. Email changes are not available here.</p></div>
+<div class="field"><label for="profile-age">Age (completed years)</label><input id="profile-age" type="text" inputmode="numeric" autocomplete="off" aria-describedby="profile-age-help profile-age-error" disabled><p id="profile-age-help" class="field-help">Optional. Leave blank to remove your age. Use a whole number from 0 to 130.</p><p id="profile-age-error" class="field-error" aria-live="polite"></p><p id="profile-confirmed" class="field-help"></p></div>
+<button id="profile-save" type="submit" class="button button--primary" disabled>Save changes</button>
+<button id="profile-reconfirm" type="button" class="button button--quiet" hidden>Reconfirm age</button><p id="profile-reconfirm-help" class="field-help" hidden>Save your changes before reconfirming age.</p></form>
+<p id="profile-status" role="status" aria-live="polite"></p>
+<div id="profile-recovery" hidden><p id="profile-snapshot" class="field-help"></p><p class="field-help">Review the saved values and your entries before retrying. Retrying an age creates a new confirmation time.</p><button id="profile-retry" type="button" class="button button--secondary" disabled>Retry reviewed changes</button><button id="profile-cancel-retry" type="button" class="button button--quiet">Keep editing instead</button></div>
+<button id="profile-refresh" type="button" class="button button--secondary" hidden>Check saved profile</button></div></section>
+        <section id="field" data-page="dashboard">
+<div class="wide-photo"><img class="landscape" alt="" src="/assets/images/run-together-hd.svg"></div>
+<header class="field-nav"><a class="word" href="#dashboard"><img src="/assets/images/stride-guide-mark.svg" alt="">Stride Guide</a>
+<nav id="short-nav" aria-label="Dashboard navigation"><a aria-current="page" href="#dashboard">Dashboard</a><a href="#workout-history">Run history</a><a href="#recommendation">Recommendation</a><a href="#analytics">Analytics</a><a href="#polar">Polar</a><a class="mobile-profile" href="#profile">Profile</a></nav>
+<button type="button" id="menu-trigger" aria-controls="short-nav" aria-expanded="false">Menu ☰</button>
+<details class="avatar"><summary aria-label="Account menu">SG</summary><div><a href="#profile">Profile</a><button id="logout-button" type="button">Log out</button></div></details></header>
+<div class="field-copy"><p><span id="salute">Hello</span>, <span id="user-name">Runner</span></p>
+<small>Today’s recommendation &nbsp; / &nbsp; Experimental</small>
+<div aria-live="polite"><h1 id="direction">No result yet</h1><p id="today-recommendation-action" hidden></p></div>
+<a class="pill" id="dashboard-primary" href="#recommendation">Get recommendation</a>
+<button class="pill" type="button" id="guide-jump">Getting started</button></div>
+<div class="field-foot"><a href="#analytics">Analytics ↗</a><a href="#polar"><svg viewBox="0 0 24 28" width="21" height="25" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="14" r="9"/><path d="M6 7 8 1h8l2 6M6 21l2 6h8l2-6"/></svg><span id="sync-label">Checking Polar…</span></a></div>
+<div hidden><p id="today-recommendation-summary">No recommendation yet</p><div id="today-start-help"></div></div>
+</section>
+<section data-page="dashboard" class="dashboard-notes"><details><summary>About this recommendation</summary><p id="today-recommendation-reference" hidden></p><p>Experimental comparisons do not establish readiness to exercise or progress.</p></details></section>
+<section class="training" id="training-week" data-page="dashboard" aria-label="Weekly training summary"></section>
+<section class="training" id="training-calendar" data-page="dashboard" aria-label="Training calendar"></section>
+
+<details class="four-weeks" data-page="dashboard"><summary>View four weeks of running activity</summary><section id="dashboard-activity" class="form-card dashboard-activity" data-page="dashboard" aria-labelledby="dashboard-activity-title">
+<div class="dashboard-card-heading"><div><p class="eyebrow">Your recorded activity</p><h2 id="dashboard-activity-title">A few weeks in view</h2></div><a id="dashboard-activity-link" href="#analytics">Explore activity →</a></div>
+<p id="dashboard-activity-period" class="field-help"></p><p id="dashboard-activity-status" role="status">Loading recorded runs…</p>
+<div id="dashboard-activity-result" hidden><p id="dashboard-activity-summary" class="dashboard-activity-summary"></p><div id="dashboard-activity-chart"></div><details><summary>Weekly dates, duration and run counts</summary><ul id="dashboard-activity-text"></ul></details><p class="field-help">Confirmed recorded runs only. Missing entries do not establish inactivity. Outlined dots mark partial weeks or incomplete duration totals.</p></div>
+<button id="dashboard-activity-retry" class="button button--secondary" type="button" hidden>Retry activity</button></section></details>
+        <section id="getting-started" class="form-card getting-started" data-page="dashboard" aria-labelledby="getting-started-title">
+          <div class="getting-started-heading"><h2 id="getting-started-title">Getting started</h2><button id="guide-toggle" class="button button--quiet" type="button" aria-expanded="true" aria-controls="guide-body">Collapse guide</button></div>
+          <p id="guide-status" role="status"></p>
+          <div id="guide-body"><ol id="guide-steps"></ol><div id="guide-actions" class="polar-actions"></div><p class="field-help">Recommendations are experimental comparisons, not exercise readiness or health clearance.</p></div>
+        </section>
+        <section class="form-card" data-page="dashboard" aria-labelledby="recent-title"><div class="form-card-header"><p class="eyebrow">Your journal</p><h2 id="recent-title">Recent runs</h2><p>Your latest entries. Ready to revisit.</p><a href="#workout-history">View all runs</a></div><div id="recent-workouts" class="history-list" aria-live="polite">Loading recent runs…</div></section>
+        <header class="page-heading" data-page="polar" hidden>
+          <div><h1>Polar Connection</h1><p>From your watch to your journal. Connect Polar Flow to bring your runs into Stride Guide.</p></div>
+          <a class="button button--secondary" href="#recommendation">Get recommendation</a>
+        </header>
+        <section class="status-grid" data-page="polar" hidden aria-label="Polar connection controls">
+          <article class="status-card polar-card" aria-labelledby="polar-status-title">
+            <div class="status-icon status-icon--blue" aria-hidden="true">P</div>
+            <div>
+              <p class="card-label">Polar run import</p>
+              <h2 id="polar-status-title">Checking connection…</h2>
+              <p id="polar-status-description" role="status">Loading your Polar connection status.</p>
+            </div>
+            <span id="polar-status-badge" class="pill pill--muted">Checking</span>
+            <div class="polar-panel" id="polar-panel" aria-busy="false">
+              <p id="polar-last-import" class="field-help">Last import: —</p>
+              <p id="polar-control-help" class="field-help">Review the consent below to enable Connect Polar.</p>
+              <div id="polar-consent-section" hidden>
+                <label class="polar-consent"><input id="polar-consent" type="checkbox" aria-describedby="polar-consent-help"> I agree to connect Polar and import my available runs into Stride Guide.</label>
+                <p id="polar-consent-help" class="field-help">You’ll sign in and authorise access on Polar. Stride Guide never asks for your Polar password.</p>
+              </div>
+              <div class="polar-actions">
+                <button id="polar-connect" type="button" class="button button--primary" disabled hidden>Connect Polar</button>
+                <button id="polar-import" type="button" class="button button--primary" disabled hidden>Import available runs</button>
+              </div><details class="polar-management"><summary>Connection options</summary><div class="polar-actions">
+                <button id="polar-refresh" type="button" class="button button--secondary">Refresh status</button>
+                <button id="polar-disconnect" type="button" class="button button--quiet" disabled hidden>Disconnect</button>
+              </div>
+              </details>
+              <p id="polar-next-import" class="field-help" hidden></p>
+              <p id="polar-auto-message" class="polar-message" role="status" aria-live="polite"></p>
+              <p id="polar-action-message" class="polar-message" role="status" aria-live="polite" hidden></p>
+              <div id="polar-disconnect-confirm" class="polar-disconnect-confirm" hidden>
+                <h3>Disconnect Polar?</h3>
+                <p>Automatic imports will stop. Your saved runs and current edits will stay. This removes access from Stride Guide only; manage Polar’s consent separately in Polar.</p>
+                <div class="polar-actions"><button id="polar-disconnect-yes" type="button" class="button button--secondary">Disconnect Polar</button><button id="polar-disconnect-cancel" type="button" class="button button--quiet">Keep connected</button></div>
+              </div>
+            </div>
+          </article>
+          <article class="task-card"><h2>Next: review your runs</h2><p>After importing, open a run, review its measurements and rate how it felt. Save any changes, then confirm the run.</p><a class="button button--secondary" href="#workout-history">Review imported runs</a><p class="field-help">Importing does not confirm a run or select an intensity for you.</p></article>
+        </section>
+
+        <section id="workout-form" class="form-card" data-page="workout-form" hidden aria-labelledby="review-title">
+          <div class="form-card-header">
+            <div>
+              <div class="heading-row">
+                <p class="eyebrow">Your journal</p>
+              </div>
+              <h2 id="review-title">Run details</h2>
+              <p>1. Review the details. 2. Save your changes. 3. Confirm the saved run.</p>
+              <span class="editor-nav"><a href="#workout-history">← Run history</a> · <a href="#dashboard">Dashboard</a></span>
+            </div>
+          </div>
+
+          <form id="workout-review-form" novalidate>
+            <div class="record-toolbar">
+              <details class="rec-record-management"><summary>Other saved runs &amp; drafts</summary><label for="workout-select">Resume a saved run</label>
+              <select id="workout-select"><option value="">Choose a run</option></select>
+              <button type="button" id="workout-load" class="button button--secondary">Load run</button>
+              <button type="button" id="workout-new" class="button button--quiet">New run</button></details>
+              <p id="workout-state" role="status">New unsaved run</p>
+              <p id="workout-message" class="alert" role="status" hidden></p>
+              <div id="workout-conflict" class="conflict-box" hidden><h3>A newer version was saved</h3><pre></pre><button type="button" data-conflict="workout" class="button button--secondary">Load saved version (discard my edits)</button><button type="button" data-reconcile="workout" class="button button--quiet">Keep my edits for review</button></div>
+            </div>
+            <fieldset>
+              <legend><span>1</span> Run</legend>
+              <div class="source-panel">
+                <div>
+                  <p class="card-label">Run source</p>
+                  <strong id="workout-source-title">New manual run</strong>
+                  <p id="workout-source-description">Enter a manual run or load an imported run from your saved records. Missing measurements can stay blank.</p>
+                </div>
+              </div>
+              <div class="field-grid">
+                <div id="manual-run-classification" class="field" data-field="sport_type" hidden>
+                  <p>Activity type not recorded. Review this entry before using it as a run.</p>
+                  <button id="classify-manual-run" class="button button--secondary" type="button">This entry was a run</button>
+                  <p id="manual-classification-help" class="field-help">Save any current edits first. Recording this as a run will reopen review and clear the old intensity rating. Review the effort, save and confirm again.</p>
+                  <p class="field-error" aria-live="polite"></p>
+                </div>
+                <div class="field" data-field="started_at"><label for="started-at">Run start · Malaysia time</label><input id="started-at" type="datetime-local" step="0.000001" aria-describedby="started-at-error"><p id="started-at-error" class="field-error" aria-live="polite"></p></div>
+                <div class="field" data-field="duration">
+                  <label for="duration">Duration</label>
+                  <div class="input-suffix">
+                    <input id="duration" name="duration" type="number" inputmode="decimal" step="any" aria-describedby="duration-help duration-error">
+                    <span>minutes</span>
+                  </div>
+                  <p id="duration-help" class="field-help">Enter the duration recorded for this run.</p>
+                  <p id="duration-error" class="field-error" aria-live="polite"></p>
+                </div>
+                <div class="field" data-field="average_heart_rate">
+                  <label for="average-heart-rate">Average heart rate</label>
+                  <div class="input-suffix">
+                    <input id="average-heart-rate" name="average_heart_rate" type="number" inputmode="decimal" step="any" aria-describedby="heart-rate-help heart-rate-error">
+                    <span>bpm</span>
+                  </div>
+                  <p id="heart-rate-help" class="field-help">Use the run’s average, not your resting or maximum heart rate. Leave blank if unknown.</p>
+                  <p id="heart-rate-error" class="field-error" aria-live="polite"></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="field choice-field" data-field="exercise_intensity" aria-describedby="intensity-help intensity-error">
+              <legend>Exercise intensity</legend>
+              <p id="run-context" class="field-help">New manual run; no start or duration entered.</p>
+              <h3>Thinking about this run as a whole, how hard did it feel?</h3>
+              <p id="intensity-help">Rate your effort during the run, not how you feel now. Think about the whole recorded session, including its warm-up, easier recovery sections and cool-down. Judge the effort for you, not someone else's pace.</p>
+              <div class="intensity-choices">
+                  <label class="intensity-choice"><input type="radio" name="exercise_intensity" value="Low" aria-describedby="intensity-help intensity-error"><span><strong>Low</strong><span>Easy overall. Breathing felt comfortable, and a full conversation would have felt easy.</span></span></label>
+                  <label class="intensity-choice"><input type="radio" name="exercise_intensity" value="Medium" aria-describedby="intensity-help intensity-error"><span><strong>Medium</strong><span>Moderate overall. Breathing was noticeably stronger; you could talk, but singing would have been difficult.</span></span></label>
+                  <label class="intensity-choice"><input type="radio" name="exercise_intensity" value="High" aria-describedby="intensity-help intensity-error"><span><strong>High</strong><span>Hard overall. During the demanding parts, you could manage only a few words before needing another breath.</span></span></label>
+              </div>
+              <details><summary>More about rating effort</summary><p>Different efforts in one run? Consider the hard and easy parts together. Do not choose High just because of one short sprint, or Low just because the finish was easy. Choose the best description of the session overall.</p>
+              <p class="field-help">You do not need to sing or talk aloud. Use how your breathing and effort felt. These are guides, not exact tests. If no description fits confidently, leave it unanswered for now.</p>
+              <p class="field-help">For a whole-run rating, try answering about 30 minutes after you finish.</p></details>
+              <p id="intensity-error" class="field-error" aria-live="polite"></p>
+              <button type="button" class="button button--quiet" data-clear-choice="exercise_intensity">Leave intensity unanswered for now</button>
+              <div class="field" data-field="session_completed"><label class="check-label"><input id="session-completed" type="checkbox"> I have reviewed this intensity rating and confirm this run has finished.</label><p class="field-help">Required only when saving an intensity rating.</p><p class="field-error" aria-live="polite"></p></div>
+            </fieldset>
+            <div class="form-actions"><button id="workout-save" class="button button--primary" type="submit">Save run</button><button id="workout-confirm" class="button button--secondary" type="button" aria-describedby="workout-next-help">Confirm saved run</button><button id="workout-use" class="button button--primary" type="button" hidden>Use this run</button><p id="workout-next-help">Save your run before confirming it. A check-in is not required.</p></div>
+          </form>
+        </section>
+        <section id="saved-conditions-panel" class="form-card" data-page="check-in" hidden aria-labelledby="check-in-title"><div class="form-card-header"><h2 id="check-in-title">Saved condition records</h2><p>Save a draft, review the assessment time, then record your answers. This stays separate from your runs.</p><a href="#dashboard">← Dashboard</a></div>
+          <form id="condition-form" novalidate>
+            <div class="record-toolbar">
+              <label for="condition-select">Resume a saved check-in</label>
+              <select id="condition-select"><option value="">Choose an assessment</option></select>
+              <button type="button" id="condition-load" class="button button--secondary">Load conditions</button>
+              <button type="button" id="condition-new" class="button button--quiet">New observation</button>
+              <p id="condition-state" role="status">New unsaved conditions</p>
+              <p id="condition-message" class="alert" role="status" hidden></p>
+              <div id="condition-conflict" class="conflict-box" hidden><h3>A newer version was saved</h3><pre></pre><button type="button" data-conflict="condition" class="button button--secondary">Load saved version (discard my edits)</button><button type="button" data-reconcile="condition" class="button button--quiet">Keep my edits for review</button></div>
+            </div>
+            <fieldset>
+              <legend><span>2</span> Your condition</legend>
+              <div class="review-note">
+                <strong>Your daily check-in</strong>
+                <p>Rate today’s stress separately from your run. Each check-in is saved on its own.</p>
+              </div>
+              <div class="field-grid field-grid--three">
+                <div class="field" data-field="sleep_hours">
+                  <label for="sleep-hours">Sleep</label>
+                  <div class="input-suffix">
+                    <input id="sleep-hours" name="sleep_hours" type="number" inputmode="decimal" step="any" aria-describedby="sleep-help sleep-error">
+                    <span>hours</span>
+                  </div>
+                  <p id="sleep-help" class="field-help">Optional. Leave blank if you’re unsure.</p>
+                  <p id="sleep-error" class="field-error" aria-live="polite"></p>
+                </div>
+              </div>
+              <fieldset class="field choice-field stress-field" data-field="stress_level" aria-describedby="stress-help stress-error">
+                <legend>Stress today so far</legend>
+                <p id="stress-assessment-time" class="field-help"></p>
+                <h3 id="stress-question">Overall, how stressed have you felt today so far?</h3>
+                <p id="stress-period-note" class="review-note">Save your draft, then choose Prepare to record to review the assessment time.</p>
+                <p id="stress-help">Think about the time you have been awake today, up to now. Include worries or pressure from things like study, work or personal life. Rate your overall experience, not just the most stressful moment. Do not guess how the rest of today will feel. This is about mental stress, not how physically hard your run felt. <strong>1 — No stress; 10 — Worst stress you can imagine.</strong> Higher numbers mean more stress. Choose the number that best fits your experience.</p>
+                <div class="stress-choices">
+                    <label class="stress-choice"><input type="radio" name="stress_level" value="1" aria-describedby="stress-help stress-error"><span>1</span></label>
+                    <label class="stress-choice"><input type="radio" name="stress_level" value="2" aria-describedby="stress-help stress-error"><span>2</span></label>
+                    <label class="stress-choice"><input type="radio" name="stress_level" value="3" aria-describedby="stress-help stress-error"><span>3</span></label>
+                    <label class="stress-choice"><input type="radio" name="stress_level" value="4" aria-describedby="stress-help stress-error"><span>4</span></label>
+                    <label class="stress-choice"><input type="radio" name="stress_level" value="5" aria-describedby="stress-help stress-error"><span>5</span></label>
+                    <label class="stress-choice"><input type="radio" name="stress_level" value="6" aria-describedby="stress-help stress-error"><span>6</span></label>
+                    <label class="stress-choice"><input type="radio" name="stress_level" value="7" aria-describedby="stress-help stress-error"><span>7</span></label>
+                    <label class="stress-choice"><input type="radio" name="stress_level" value="8" aria-describedby="stress-help stress-error"><span>8</span></label>
+                    <label class="stress-choice"><input type="radio" name="stress_level" value="9" aria-describedby="stress-help stress-error"><span>9</span></label>
+                    <label class="stress-choice"><input type="radio" name="stress_level" value="10" aria-describedby="stress-help stress-error"><span>10</span></label>
+                </div>
+                <p id="stress-error" class="field-error" aria-live="polite"></p>
+                <button type="button" class="button button--quiet" data-clear-choice="stress_level">Not sure / skip for now</button>
+              </fieldset>
+              <div id="correction-field" class="field" data-field="correction" hidden><label class="check-label"><input id="condition-correction" type="checkbox"> This is a correction to this recorded assessment, for its original observation period.</label><p class="field-help">For how you feel at a new time, choose New observation instead.</p><p class="field-error" aria-live="polite"></p></div>
+            </fieldset>
+            <div class="form-actions"><button id="condition-save" class="button button--primary" type="submit">Save conditions</button><button id="condition-prepare" class="button button--secondary" type="button">Review assessment time</button><button id="condition-record" class="button button--secondary" type="button">Record conditions</button><button id="condition-cancel" class="button button--quiet" type="button" hidden>Cancel recording / edit draft</button><p id="condition-next-help">Save a draft before reviewing its assessment time.</p></div>
+          </form>
+          <div class="form-card-header"><h2>Saved check-ins</h2><p>Use the saved check-in selector above to return to an earlier entry.</p><div class="record-pages"><button id="condition-prev" type="button" class="button button--quiet">Previous assessments</button><span id="condition-page"></span><button id="condition-next" type="button" class="button button--quiet">Next assessments</button></div></div>
+        </section>
+        <section id="workout-history" class="form-card history-card" data-page="workout-history" hidden aria-labelledby="history-title">
+          <div class="form-card-header"><p class="eyebrow">Your journal</p><h1 id="history-title">Run history</h1><p>Your runs, all in one place. Open an entry to review its details. Dates are shown in Malaysia time, newest first.</p><p><a href="#dashboard">← Dashboard</a> · <a href="#recommendation">Return to recommendation</a></p><button id="refresh-records" class="button button--secondary" type="button">Refresh saved records</button></div>
+<div id="training-history" class="training" tabindex="-1" hidden></div>
+          <p id="list-message" class="alert" role="status"></p>
+          <label class="field-help" for="run-review-filter"><input id="run-review-filter" type="checkbox"> Show only runs that need review</label>
+          <div id="workout-list" class="history-list"></div>
+          <div class="record-pages"><button id="workout-prev" type="button" class="button button--quiet">Previous runs</button><span id="workout-page"></span><button id="workout-next" type="button" class="button button--quiet">Next runs</button></div>
+        </section>
+
+
+
+<section id="analytics-page" data-page="analytics" hidden aria-labelledby="analytics-title">
+  <header class="page-heading"><div><p class="eyebrow">Your running journal</p><h1 id="analytics-title">Analytics</h1><p>Your recorded runs and saved assessments, each in its own view.</p></div><a class="button button--primary" href="#recommendation">Get recommendation</a></header>
+  <details class="training weekly-analysis"><summary>Weekly summary &amp; personalised insights</summary><div id="training-analysis"></div></details>
+  <div class="analytics-tabs" role="tablist" aria-label="Analytics views">
+    <button id="activity-tab" type="button" role="tab" aria-selected="true" aria-controls="activity-panel">Running Activity<span>By run date</span></button>
+    <button id="assessment-tab" type="button" role="tab" aria-selected="false" aria-controls="assessment-panel" tabindex="-1">Recommendation History<span>By assessment date</span></button>
+  </div>
+  <section id="activity-panel" role="tabpanel" aria-labelledby="activity-tab">
+    <h2>Running Activity</h2>
+    <p class="analytics-note">Confirmed recorded runs only. Missing entries do not establish inactivity. These charts do not measure fitness, recovery or recommendation effectiveness.</p>
+    <div class="activity-quick" role="group" aria-label="Run date quick filters"><button id="activity-seven" class="button button--secondary" type="button" aria-pressed="false">Last 7 days</button><button id="activity-thirty" class="button button--secondary" type="button" aria-pressed="true">Last 30 days</button><button id="activity-custom" class="button button--secondary" type="button" aria-pressed="false">Custom dates</button></div>
+    <form id="activity-filter" class="analytics-filter" novalidate aria-label="Filter by run date">
+      <div class="field"><label for="activity-from">Run date · from</label><input id="activity-from" type="date" required min="1000-01-01" max="9998-12-31" aria-describedby="activity-from-error"><p id="activity-from-error" class="field-error" aria-live="polite"></p></div>
+      <div class="field"><label for="activity-to">Run date · to</label><input id="activity-to" type="date" required min="1000-01-01" max="9998-12-31" aria-describedby="activity-to-error"><p id="activity-to-error" class="field-error" aria-live="polite"></p></div>
+      <button class="button button--primary" type="submit">Apply run dates</button>
+      <p class="field-help">Inclusive Malaysia dates, based on when each run started. Quick filters include today. Choose up to 366 days.</p>
+    </form>
+    <div id="activity-status" role="status" aria-live="polite"></div><button id="activity-refresh" type="button" class="button button--secondary">Refresh running activity</button>
+    <div id="activity-results" hidden>
+      <p id="activity-period" class="eyebrow"></p>
+      <dl class="analytics-cards activity-cards"><div><dt>Confirmed recorded runs</dt><dd id="activity-total">—</dd></div><div><dt id="activity-duration-label">Total running time</dt><dd id="activity-duration">—</dd></div></dl>
+      <p id="activity-coverage" class="field-help"></p><p id="activity-empty" hidden>No confirmed running records in this period.</p>
+      <section class="form-card analytics-chart" aria-labelledby="activity-week-title"><h3 id="activity-week-title">Weekly running duration</h3><p>Monday–Sunday weeks. Partial weeks include only the selected dates. Each run’s full duration belongs to its start date.</p><div id="activity-line" class="activity-line" tabindex="0" role="region" aria-label="Weekly duration line graph; scroll horizontally if needed"></div><p class="field-help">Solid dots: complete weeks and durations. Outlined dots: partial week or missing durations. A ? and a gap mean duration is unavailable. No recorded runs is shown as zero; this does not establish inactivity.</p><h4>Weekly dates, duration and run counts</h4><div id="activity-weeks"></div></section>
+      <section class="hr-insights" id="activity-insights" hidden aria-labelledby="activity-hr-title"><h3 id="activity-hr-title">Personalised heart rate insights</h3><label for="activity-hr-run">Compare a confirmed run</label><select id="activity-hr-run"></select><div id="activity-hr"></div><p class="field-help">Heart rate is for comparison only. It does not change your recommendation or establish recovery.</p></section><section class="form-card" aria-labelledby="activity-runs-title"><div class="form-card-header"><h3 id="activity-runs-title">Individual runs</h3><p>Run dates in Malaysia time, oldest first. Manual and Polar entries are shown separately.</p></div><ol id="activity-runs" class="activity-runs"></ol></section>
+    </div>
+  </section>
+  <section id="assessment-panel" role="tabpanel" aria-labelledby="assessment-tab" hidden>
+  <h2>Recommendation History</h2><p class="eyebrow">Experimental assessments by assessment date</p>
+  <p class="analytics-note">These counts describe experimental assessments, including any hypothetical assessments. They do not measure fitness, recovery, training effectiveness or whether you followed a recommendation.</p>
+  <form id="analytics-filter" class="analytics-filter" novalidate aria-label="Filter by assessment date">
+    <div class="field"><label for="analytics-from">Assessment date · from</label><input id="analytics-from" type="date" min="1000-01-01" max="9998-12-31" aria-describedby="analytics-from-error"><p id="analytics-from-error" class="field-error" aria-live="polite"></p></div>
+    <div class="field"><label for="analytics-to">Assessment date · to</label><input id="analytics-to" type="date" min="1000-01-01" max="9998-12-31" aria-describedby="analytics-to-error"><p id="analytics-to-error" class="field-error" aria-live="polite"></p></div>
+    <button class="button button--primary" type="submit">Apply dates</button><button id="analytics-reset" class="button button--secondary" type="button">All dates</button>
+    <p class="field-help">Inclusive Malaysia dates, based on when the assessment was evaluated—not when the reference run happened. Leave a bound blank for an open-ended period.</p>
+  </form>
+  <div id="analytics-status" role="status" aria-live="polite"></div><button id="analytics-refresh" type="button" class="button button--secondary">Refresh assessments</button>
+  <div id="analytics-results" hidden>
+    <p id="analytics-period" class="eyebrow"></p>
+    <dl class="analytics-cards"><div><dt>Total saved assessments</dt><dd id="analytics-total">—</dd></div><div><dt>Increase</dt><dd id="analytics-increase">—</dd></div><div><dt>Maintain</dt><dd id="analytics-maintain">—</dd></div><div><dt>Reduce</dt><dd id="analytics-reduce">—</dd></div></dl>
+    <section class="form-card analytics-chart" aria-labelledby="analytics-chart-title"><h2 id="analytics-chart-title">Recommendations in this period</h2><p>Counts across the full selected assessment period.</p><div id="analytics-bars" aria-hidden="true"></div><p id="analytics-chart-text"></p></section>
+    <section class="form-card" aria-labelledby="analytics-history-title"><div class="form-card-header"><h2 id="analytics-history-title">Saved assessments</h2><p>Newest assessment first. Open details for the original inputs and reference-run date.</p></div><div id="analytics-list" class="history-list"></div><div class="record-pages"><button id="analytics-prev" class="button button--secondary" type="button">Previous assessments</button><span id="analytics-page-number"></span><button id="analytics-next" class="button button--secondary" type="button">Next assessments</button></div></section>
+  </div>
+  <section id="analytics-detail" class="form-card analytics-detail" hidden tabindex="-1" aria-labelledby="analytics-detail-title"><div class="form-card-header"><button id="analytics-close" type="button" class="button button--secondary">Back to assessments</button><h2 id="analytics-detail-title">Assessment details</h2><p>Original snapshot as recorded. Later edits to the reference run do not change this assessment.</p></div><div id="analytics-detail-content"></div></section>
+  </section>
+</section>
+
+<section id="recommendation-page" data-flow="simple" data-page="recommendation" hidden class="rule-main"><p class="eyebrow">Your next comparable run · Experimental</p><h1>Get recommendation</h1><p class="intro">Choose a run. Check in with yourself. Explore what changes for your next comparable run.</p>
+<aside class="experiment-note"><strong>A demonstration, not a training plan.</strong> Complete answers do not establish readiness to exercise or progress. The result assumes a comparable next run; suitability and progression history remain unverified.</aside>
+<ol class="rec-journey" aria-label="Recommendation steps"><li>1. Choose a run</li><li>2. Sleep &amp; stress</li><li>3. Your result</li></ol>
+<p id="rec-message" role="status" aria-live="polite">Loading your saved runs…</p><p id="rec-sign-in" hidden><a href="/#login" target="_blank" rel="noopener">Sign in to Stride Guide ↗</a>, then return and choose Reload runs.</p>
+<div id="rec-test" role="group">
+<section class="rule-step" aria-labelledby="rec-step-one"><p class="eyebrow">Step 1</p><h2 id="rec-step-one">Choose your reference run</h2><p>Choose a confirmed manual or Polar run with saved duration and your effort rating. Heart rate is optional.</p>
+<div id="rec-picker"><div id="rec-run-cards" class="rec-run-cards" role="group" aria-label="Recent saved runs"></div><select id="rec-run" hidden aria-label="Selected reference run"><option value="">Choose a run</option></select><div class="rule-toolbar"><button id="rec-reload" class="button button--quiet" type="button">Refresh runs</button><button id="rec-prev" class="button button--quiet" type="button">Newer runs</button><span id="rec-page"></span><button id="rec-next" class="button button--quiet" type="button">Older runs</button></div></div>
+<p id="rec-run-error" class="field-error" aria-live="polite"></p><div id="rec-reference" class="reference-summary" tabindex="-1">Choose a run above.</div><button id="rec-change-run" type="button" class="button button--quiet" hidden>Change run</button>
+<div class="rec-secondary"><button id="start-manual" class="button button--secondary" type="button">Add a manual run</button><details class="recommendation-tools"><summary>Import from Polar</summary><div id="recommendation-polar"></div></details></div>
+<details class="recommendation-tools" id="rec-editor"><summary>Run review &amp; editing</summary><p>Save any changes, then confirm the saved run. Your chosen run will stay selected.</p><div id="recommendation-editor"></div></details>
+</section>
+<section class="rule-step" aria-labelledby="rec-step-two"><p class="eyebrow">Step 2</p><h2 id="rec-step-two">Your current sleep &amp; stress</h2><p id="rec-cutoff" class="review-note">Choose a confirmed run to prepare the assessment time.</p><p id="rec-cutoff-error" class="field-error" aria-live="polite"></p>
+<input id="rec-condition-mode" type="hidden" value="current"><p id="rec-mode-error" class="field-error" aria-live="polite"></p>
+<div class="rule-fields"><div><label for="rec-sleep">Sleep hours</label><input id="rec-sleep" type="number" inputmode="decimal" min="0" max="24" step="any" required aria-describedby="rec-sleep-help rec-sleep-error"><p id="rec-sleep-help" class="field-help">Your most recent main sleep ending before the assessment time. Enter 0–24 hours.</p><p id="rec-sleep-error" class="field-error" aria-live="polite"></p></div>
+<div><label for="rec-stress">Stress today so far</label><input id="rec-stress" type="number" inputmode="numeric" min="1" max="10" step="1" required aria-describedby="rec-stress-help rec-stress-error"><p id="rec-stress-help" class="field-help">Consider today since waking: 1 — No stress; 10 — Worst stress you can imagine. Choose a whole number.</p><p id="rec-stress-error" class="field-error" aria-live="polite"></p></div></div><p class="field-help">Use how you feel today, not how you felt on the run’s date. These answers are saved with this assessment in Analytics, not as a separate daily check-in.</p><p class="field-help">Measurement wording is pending supervisor/domain review.</p>
+<details class="recommendation-tools"><summary>Comparison assumptions &amp; assessment time</summary><button id="rec-prepare" type="button" class="button button--secondary">Refresh assessment time</button><p>We can check the saved run’s details. We cannot assess whether it is comparable or suitable, or account for illness, injury, a race, a break from running or accumulated training load.</p></details>
+<p id="rec-input-summary" class="field-help"></p><input id="rec-ack" type="checkbox" hidden><p id="rec-ack-error" class="field-error" aria-live="polite"></p><p id="rec-ack-help" class="field-help">By choosing Get recommendation: I have reviewed these answers for the displayed time and understand this is an assumed comparison. This acknowledgement does not verify suitability or readiness.</p>
+<p id="rec-submit-help">Choose a run, then enter your current sleep and stress.</p><button id="rec-submit" type="button" class="button button--primary" aria-describedby="rec-submit-help rec-ack-help">Get recommendation</button></section>
+<section id="rec-output" class="rule-step" tabindex="-1" hidden aria-labelledby="rec-step-four"><p class="eyebrow">Step 3</p><h2 id="rec-step-four">Your experimental result</h2><p>Successful assessments are saved automatically to Analytics. Look for a confirmed Saved message below.</p>
+<div id="rec-save-panel" class="assessment-save" hidden><p id="rec-save-status" role="status" aria-live="polite"></p><p id="rec-pending-summary" class="field-help"></p><div class="polar-actions"><button id="rec-retry" type="button" class="button button--primary" hidden>Retry original assessment</button><button id="rec-new-assessment" type="button" class="button button--quiet" hidden>Start a new assessment instead</button><a id="rec-analytics-link" class="button button--secondary" href="#analytics">View in Analytics</a></div></div>
+<div id="rec-result" hidden aria-live="polite" tabindex="-1"><p class="eyebrow">Experimental · Context unverified</p><h2 id="rec-heading"></h2><p id="rec-action" class="result-action"></p><dl class="dimension-grid"><div><dt>Duration</dt><dd id="rec-duration-change"></dd></div><div><dt>Intensity</dt><dd id="rec-intensity-change"></dd></div></dl><p id="rec-dimensions"></p><p id="rec-explanation"></p><div id="rec-method"></div><details><summary>Run and condition details</summary><p id="rec-timing"></p><p id="rec-result-conditions"></p></details><aside id="rec-limitations" class="experiment-note"></aside><details><summary>Experiment details</summary><pre id="rec-trace"></pre></details><p class="field-help">No target duration, pace or size of change is prescribed. Repeated results are not a progression schedule. Do not change truthful answers to obtain a different result.</p><section class="hr-insights" hidden id="rec-insights" aria-labelledby="rec-hr-title"><h3 id="rec-hr-title">Personalised heart rate insights</h3><div id="rec-hr"></div><p class="field-help">Heart rate is for comparison only. It does not change your recommendation or establish recovery.</p></section></div></section>
+<details class="recommendation-tools" id="saved-conditions"><summary>Manage saved condition records (optional)</summary><p>This is only for saving or correcting a journal entry. To get a recommendation, use the current sleep and stress fields above; saved entries are not selected automatically.</p><div id="recommendation-conditions"></div></details>
+</div></section>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <details id="appearance" class="appearance">
+    <summary>Appearance</summary>
+    <label for="appearance-theme">Colour theme</label>
+    <select id="appearance-theme"><option value="system">Follow device</option><option value="light">Light</option><option value="dark">Dark</option></select>
+    <label class="motion-choice" for="appearance-motion"><input id="appearance-motion" type="checkbox" checked> Gentle motion</label>
+    <p id="appearance-note"></p><p id="appearance-status" role="status"></p>
+    <button id="appearance-close" type="button" class="button button--secondary">Done</button>
+  </details>
+</body>
+</html>
+
+
+
+
+
+

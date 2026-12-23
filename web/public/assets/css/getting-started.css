@@ -1,0 +1,8 @@
+.getting-started { padding: 1.25rem; }
+.getting-started-heading { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+.getting-started-heading h2 { margin:0; font-size:1.35rem; }
+#getting-started #guide-steps { padding-left:1.4rem; margin: .75rem 0 1rem; display:grid; gap:.5rem; }
+#getting-started .is-complete { color:var(--muted, #526c62); }
+#getting-started .polar-actions { display:flex; flex-wrap:wrap; gap:.65rem; }
+#getting-started button { min-height:44px; white-space:normal; }
+@media(max-width:540px) { #getting-started .polar-actions > button { flex:1 1 100%; } }

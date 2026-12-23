@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Experimental Demo · Stride Guide</title>
+<link rel="stylesheet" href="/assets/css/app.css"><link rel="stylesheet" href="/assets/css/demo.css"><script src="/assets/js/demo.js" defer></script></head>
+<body><header class="topbar"><a class="brand" href="/">Stride Guide</a><span class="pill pill--draft">Experimental · samples only</span></header>
+<main class="demo-main"><p class="eyebrow">SAMPLE DEMO</p><h1>Explore a sample run.</h1>
+<p>Explore the saved Random Forest with fictional inputs—not your workouts. Nothing here is saved to workout history.</p>
+<aside class="review-note"><strong>Experimental simulation—not personalised training advice.</strong><p>This experimental result follows project-defined rules. It has not been validated as personalised training advice.</p></aside>
+<section class="form-card"><div class="form-card-header"><h2>Choose a fictional reference run</h2><p>All samples assume a completed run with post-run sleep/stress context, an adult without illness/injury or other contraindications, a suitable plan and progression eligibility. These assumptions are fictional, not verified by the five inputs.</p></div>
+<div class="demo-body"><label for="sample">Fictional sample</label><select id="sample" disabled><option value="">Choose a sample</option></select>
+<dl id="sample-values" hidden></dl><p>The comparison is a hypothetical next comparable session that would otherwise repeat this sample run. No next-run date or numerical adjustment is prescribed. Sleep timing and equivalence to the app’s manual measurements remain unresolved.</p>
+<button id="run-demo" class="button button--primary" disabled>Run experimental simulation</button><button id="reload-demo" class="button button--secondary" type="button" hidden>Reload samples</button>
+<p id="demo-status" role="status" aria-live="polite">Loading fictional samples…</p></div></section>
+<section id="demo-result" class="form-card demo-result" hidden aria-labelledby="result-title"><div class="form-card-header"><p class="eyebrow">EXPERIMENTAL SIMULATION</p><h2 id="result-title"></h2><p id="result-reference"></p></div><div class="demo-body"><p id="result-action"></p><p>Direction comes from the saved Random Forest and is checked against the experimental policy. The duration/intensity adjustment is a separate deterministic policy output—not learned by the forest.</p><p>This experimental result follows project-defined rules. It has not been validated as personalised training advice.</p><small>Model/policy: five_input_adjustment_v2</small></div></section>
+<details><summary>What this demonstration does—and does not—show</summary><p>RF matched all 6,776 labelled test cases; only 51.19% of all test records had eligible labels/actions. A small decision tree also matched perfectly. These are selectively generated-rule agreement scores, not evidence of safe or effective advice. The test partition was reused from an earlier experiment.</p><p>No fitness, real-record selection, Polar import, probability-as-safety score, retraining or dataset changes. Real-record predictions remain unavailable in the main app.</p></details>
+</main></body></html>

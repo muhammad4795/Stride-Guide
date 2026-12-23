@@ -1,0 +1,1700 @@
+{
+    "empty_month": {
+        "data": {
+            "status": "available",
+            "timezone": "Asia/Kuala_Lumpur",
+            "computed_at": "2025-01-01T12:30:00.000000+08:00",
+            "month": "2024-02",
+            "previous_month": "2024-01",
+            "next_month": "2024-03",
+            "total_runs": 0,
+            "days": [
+                {
+                    "date": "2024-02-01",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-02",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-03",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-04",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-05",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-06",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-07",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-08",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-09",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-10",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-11",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-12",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-13",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-14",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-15",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-16",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-17",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-18",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-19",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-20",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-21",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-22",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-23",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-24",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-25",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-26",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-27",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-28",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-29",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                }
+            ]
+        }
+    },
+    "new_user": {
+        "data": {
+            "status": "available",
+            "timezone": "Asia/Kuala_Lumpur",
+            "computed_at": "2025-01-01T12:30:00.000000+08:00",
+            "partial_week": true,
+            "selected": {
+                "week_start": "2024-12-30",
+                "week_end": "2025-01-05",
+                "until_exclusive": "2025-01-01T12:30:00.000001+08:00",
+                "predates_account": true,
+                "total_runs": 0,
+                "runs_with_duration": 0,
+                "total_duration_seconds": 0,
+                "duration_status": "complete",
+                "average_duration_seconds": null,
+                "longest_duration_seconds": null,
+                "runs_with_hr": 0,
+                "average_hr_bpm": null,
+                "active_days": 0,
+                "rated_runs": 0,
+                "intensity": {
+                    "Low": {
+                        "count": 0,
+                        "pct": null
+                    },
+                    "Medium": {
+                        "count": 0,
+                        "pct": null
+                    },
+                    "High": {
+                        "count": 0,
+                        "pct": null
+                    }
+                },
+                "days": [
+                    {
+                        "date": "2024-12-30",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-12-31",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2025-01-01",
+                        "coverage": "partial",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2025-01-02",
+                        "coverage": "outside",
+                        "total_runs": null,
+                        "runs_with_duration": null,
+                        "total_duration_seconds": null,
+                        "duration_status": null
+                    },
+                    {
+                        "date": "2025-01-03",
+                        "coverage": "outside",
+                        "total_runs": null,
+                        "runs_with_duration": null,
+                        "total_duration_seconds": null,
+                        "duration_status": null
+                    },
+                    {
+                        "date": "2025-01-04",
+                        "coverage": "outside",
+                        "total_runs": null,
+                        "runs_with_duration": null,
+                        "total_duration_seconds": null,
+                        "duration_status": null
+                    },
+                    {
+                        "date": "2025-01-05",
+                        "coverage": "outside",
+                        "total_runs": null,
+                        "runs_with_duration": null,
+                        "total_duration_seconds": null,
+                        "duration_status": null
+                    }
+                ],
+                "recommendations": {
+                    "total": 0,
+                    "directions": {
+                        "Increase": 0,
+                        "Maintain": 0,
+                        "Reduce": 0
+                    }
+                }
+            },
+            "previous": {
+                "week_start": "2024-12-23",
+                "week_end": "2024-12-29",
+                "until_exclusive": "2024-12-25T12:30:00.000001+08:00",
+                "predates_account": true,
+                "total_runs": 0,
+                "runs_with_duration": 0,
+                "total_duration_seconds": 0,
+                "duration_status": "complete",
+                "average_duration_seconds": null,
+                "longest_duration_seconds": null,
+                "runs_with_hr": 0,
+                "average_hr_bpm": null,
+                "active_days": 0,
+                "rated_runs": 0,
+                "intensity": {
+                    "Low": {
+                        "count": 0,
+                        "pct": null
+                    },
+                    "Medium": {
+                        "count": 0,
+                        "pct": null
+                    },
+                    "High": {
+                        "count": 0,
+                        "pct": null
+                    }
+                },
+                "days": [
+                    {
+                        "date": "2024-12-23",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-12-24",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-12-25",
+                        "coverage": "partial",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-12-26",
+                        "coverage": "outside",
+                        "total_runs": null,
+                        "runs_with_duration": null,
+                        "total_duration_seconds": null,
+                        "duration_status": null
+                    },
+                    {
+                        "date": "2024-12-27",
+                        "coverage": "outside",
+                        "total_runs": null,
+                        "runs_with_duration": null,
+                        "total_duration_seconds": null,
+                        "duration_status": null
+                    },
+                    {
+                        "date": "2024-12-28",
+                        "coverage": "outside",
+                        "total_runs": null,
+                        "runs_with_duration": null,
+                        "total_duration_seconds": null,
+                        "duration_status": null
+                    },
+                    {
+                        "date": "2024-12-29",
+                        "coverage": "outside",
+                        "total_runs": null,
+                        "runs_with_duration": null,
+                        "total_duration_seconds": null,
+                        "duration_status": null
+                    }
+                ],
+                "recommendations": {
+                    "total": 0,
+                    "directions": {
+                        "Increase": 0,
+                        "Maintain": 0,
+                        "Reduce": 0
+                    }
+                }
+            },
+            "comparison": {
+                "total_runs": {
+                    "difference": 0,
+                    "change_pct": null
+                },
+                "active_days": {
+                    "difference": 0,
+                    "change_pct": null
+                },
+                "total_duration_seconds": {
+                    "difference": null,
+                    "change_pct": null
+                },
+                "average_duration_seconds": {
+                    "difference": null,
+                    "change_pct": null
+                },
+                "average_hr_bpm": {
+                    "difference": null,
+                    "change_pct": null
+                },
+                "intensity": {
+                    "Low": {
+                        "difference": null,
+                        "change_pct": null,
+                        "percentage_points": null,
+                        "share_change_pct": null
+                    },
+                    "Medium": {
+                        "difference": null,
+                        "change_pct": null,
+                        "percentage_points": null,
+                        "share_change_pct": null
+                    },
+                    "High": {
+                        "difference": null,
+                        "change_pct": null,
+                        "percentage_points": null,
+                        "share_change_pct": null
+                    }
+                }
+            },
+            "insights": [
+                {
+                    "id": "no_recorded_runs",
+                    "count": 0
+                }
+            ],
+            "latest_run": null
+        }
+    },
+    "populated_month": {
+        "data": {
+            "status": "available",
+            "timezone": "Asia/Kuala_Lumpur",
+            "computed_at": "2025-01-01T12:30:00.000000+08:00",
+            "month": "2024-02",
+            "previous_month": "2024-01",
+            "next_month": "2024-03",
+            "total_runs": 3,
+            "days": [
+                {
+                    "date": "2024-02-01",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-02",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-03",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-04",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-05",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-06",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-07",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-08",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-09",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-10",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-11",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-12",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-13",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-14",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-15",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-16",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-17",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-18",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-19",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-20",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-21",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-22",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-23",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-24",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-25",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-26",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-27",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-28",
+                    "coverage": "full",
+                    "total_runs": 0,
+                    "runs_with_duration": 0,
+                    "total_duration_seconds": 0,
+                    "duration_status": "complete",
+                    "items": []
+                },
+                {
+                    "date": "2024-02-29",
+                    "coverage": "full",
+                    "total_runs": 3,
+                    "runs_with_duration": 2,
+                    "total_duration_seconds": 300.375,
+                    "duration_status": "partial",
+                    "items": [
+                        {
+                            "id": "1",
+                            "revision": 1,
+                            "run_date": "2024-02-29",
+                            "started_at": "2024-02-29T00:00:00.000000+08:00",
+                            "source": "manual",
+                            "sport_type": "running",
+                            "review_status": "confirmed",
+                            "duration_seconds": 100.125,
+                            "exercise_intensity": "Low",
+                            "average_heart_rate_bpm": 130
+                        },
+                        {
+                            "id": "2",
+                            "revision": 1,
+                            "run_date": "2024-02-29",
+                            "started_at": "2024-02-29T00:00:00.000000+08:00",
+                            "source": "polar",
+                            "sport_type": "ROAD_RUNNING",
+                            "review_status": "confirmed",
+                            "duration_seconds": 200.25,
+                            "exercise_intensity": "High",
+                            "average_heart_rate_bpm": 160
+                        },
+                        {
+                            "id": "3",
+                            "revision": 1,
+                            "run_date": "2024-02-29",
+                            "started_at": "2024-02-29T23:59:59.999999+08:00",
+                            "source": "manual",
+                            "sport_type": "running",
+                            "review_status": "confirmed",
+                            "duration_seconds": null,
+                            "exercise_intensity": null,
+                            "average_heart_rate_bpm": null
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "incomplete_measurements": {
+        "data": {
+            "status": "available",
+            "timezone": "Asia/Kuala_Lumpur",
+            "computed_at": "2025-01-01T12:30:00.000000+08:00",
+            "partial_week": false,
+            "selected": {
+                "week_start": "2024-02-26",
+                "week_end": "2024-03-03",
+                "until_exclusive": "2024-03-04T00:00:00.000000+08:00",
+                "predates_account": false,
+                "total_runs": 4,
+                "runs_with_duration": 2,
+                "total_duration_seconds": 300.375,
+                "duration_status": "partial",
+                "average_duration_seconds": 150.1875,
+                "longest_duration_seconds": 200.25,
+                "runs_with_hr": 2,
+                "average_hr_bpm": 145,
+                "active_days": 2,
+                "rated_runs": 3,
+                "intensity": {
+                    "Low": {
+                        "count": 1,
+                        "pct": 33.333333333333336
+                    },
+                    "Medium": {
+                        "count": 1,
+                        "pct": 33.333333333333336
+                    },
+                    "High": {
+                        "count": 1,
+                        "pct": 33.333333333333336
+                    }
+                },
+                "days": [
+                    {
+                        "date": "2024-02-26",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-02-27",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-02-28",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-02-29",
+                        "coverage": "full",
+                        "total_runs": 3,
+                        "runs_with_duration": 2,
+                        "total_duration_seconds": 300.375,
+                        "duration_status": "partial"
+                    },
+                    {
+                        "date": "2024-03-01",
+                        "coverage": "full",
+                        "total_runs": 1,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": null,
+                        "duration_status": "unavailable"
+                    },
+                    {
+                        "date": "2024-03-02",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-03-03",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    }
+                ],
+                "recommendations": {
+                    "total": 0,
+                    "directions": {
+                        "Increase": 0,
+                        "Maintain": 0,
+                        "Reduce": 0
+                    }
+                }
+            },
+            "previous": {
+                "week_start": "2024-02-19",
+                "week_end": "2024-02-25",
+                "until_exclusive": "2024-02-26T00:00:00.000000+08:00",
+                "predates_account": false,
+                "total_runs": 0,
+                "runs_with_duration": 0,
+                "total_duration_seconds": 0,
+                "duration_status": "complete",
+                "average_duration_seconds": null,
+                "longest_duration_seconds": null,
+                "runs_with_hr": 0,
+                "average_hr_bpm": null,
+                "active_days": 0,
+                "rated_runs": 0,
+                "intensity": {
+                    "Low": {
+                        "count": 0,
+                        "pct": null
+                    },
+                    "Medium": {
+                        "count": 0,
+                        "pct": null
+                    },
+                    "High": {
+                        "count": 0,
+                        "pct": null
+                    }
+                },
+                "days": [
+                    {
+                        "date": "2024-02-19",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-02-20",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-02-21",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-02-22",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-02-23",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-02-24",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-02-25",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    }
+                ],
+                "recommendations": {
+                    "total": 0,
+                    "directions": {
+                        "Increase": 0,
+                        "Maintain": 0,
+                        "Reduce": 0
+                    }
+                }
+            },
+            "comparison": {
+                "total_runs": {
+                    "difference": 4,
+                    "change_pct": null
+                },
+                "active_days": {
+                    "difference": 2,
+                    "change_pct": null
+                },
+                "total_duration_seconds": {
+                    "difference": null,
+                    "change_pct": null
+                },
+                "average_duration_seconds": {
+                    "difference": null,
+                    "change_pct": null
+                },
+                "average_hr_bpm": {
+                    "difference": null,
+                    "change_pct": null
+                },
+                "intensity": {
+                    "Low": {
+                        "difference": null,
+                        "change_pct": null,
+                        "percentage_points": null,
+                        "share_change_pct": null
+                    },
+                    "Medium": {
+                        "difference": null,
+                        "change_pct": null,
+                        "percentage_points": null,
+                        "share_change_pct": null
+                    },
+                    "High": {
+                        "difference": null,
+                        "change_pct": null,
+                        "percentage_points": null,
+                        "share_change_pct": null
+                    }
+                }
+            },
+            "insights": [
+                {
+                    "id": "active_days",
+                    "count": 2
+                },
+                {
+                    "id": "longest_known_run",
+                    "seconds": 200.25
+                },
+                {
+                    "id": "rated_share",
+                    "level": "Low",
+                    "rated_runs": 3,
+                    "count": 1,
+                    "pct": 33.333333333333336
+                },
+                {
+                    "id": "rated_share",
+                    "level": "Medium",
+                    "rated_runs": 3,
+                    "count": 1,
+                    "pct": 33.333333333333336
+                },
+                {
+                    "id": "rated_share",
+                    "level": "High",
+                    "rated_runs": 3,
+                    "count": 1,
+                    "pct": 33.333333333333336
+                }
+            ],
+            "latest_run": {
+                "id": "4",
+                "revision": 1,
+                "run_date": "2024-03-01",
+                "started_at": "2024-03-01T00:00:00.000000+08:00",
+                "source": "manual",
+                "sport_type": "running",
+                "review_status": "confirmed",
+                "duration_seconds": null,
+                "exercise_intensity": "Medium",
+                "average_heart_rate_bpm": null
+            }
+        }
+    },
+    "partial_week": {
+        "data": {
+            "status": "available",
+            "timezone": "Asia/Kuala_Lumpur",
+            "computed_at": "2025-01-01T12:30:00.000000+08:00",
+            "partial_week": true,
+            "selected": {
+                "week_start": "2024-12-30",
+                "week_end": "2025-01-05",
+                "until_exclusive": "2025-01-01T12:30:00.000001+08:00",
+                "predates_account": false,
+                "total_runs": 3,
+                "runs_with_duration": 3,
+                "total_duration_seconds": 1800,
+                "duration_status": "complete",
+                "average_duration_seconds": 600,
+                "longest_duration_seconds": 900,
+                "runs_with_hr": 3,
+                "average_hr_bpm": 140,
+                "active_days": 3,
+                "rated_runs": 3,
+                "intensity": {
+                    "Low": {
+                        "count": 2,
+                        "pct": 66.66666666666667
+                    },
+                    "Medium": {
+                        "count": 1,
+                        "pct": 33.333333333333336
+                    },
+                    "High": {
+                        "count": 0,
+                        "pct": 0
+                    }
+                },
+                "days": [
+                    {
+                        "date": "2024-12-30",
+                        "coverage": "full",
+                        "total_runs": 1,
+                        "runs_with_duration": 1,
+                        "total_duration_seconds": 500,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-12-31",
+                        "coverage": "full",
+                        "total_runs": 1,
+                        "runs_with_duration": 1,
+                        "total_duration_seconds": 400,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2025-01-01",
+                        "coverage": "partial",
+                        "total_runs": 1,
+                        "runs_with_duration": 1,
+                        "total_duration_seconds": 900,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2025-01-02",
+                        "coverage": "outside",
+                        "total_runs": null,
+                        "runs_with_duration": null,
+                        "total_duration_seconds": null,
+                        "duration_status": null
+                    },
+                    {
+                        "date": "2025-01-03",
+                        "coverage": "outside",
+                        "total_runs": null,
+                        "runs_with_duration": null,
+                        "total_duration_seconds": null,
+                        "duration_status": null
+                    },
+                    {
+                        "date": "2025-01-04",
+                        "coverage": "outside",
+                        "total_runs": null,
+                        "runs_with_duration": null,
+                        "total_duration_seconds": null,
+                        "duration_status": null
+                    },
+                    {
+                        "date": "2025-01-05",
+                        "coverage": "outside",
+                        "total_runs": null,
+                        "runs_with_duration": null,
+                        "total_duration_seconds": null,
+                        "duration_status": null
+                    }
+                ],
+                "recommendations": {
+                    "total": 3,
+                    "directions": {
+                        "Increase": 1,
+                        "Maintain": 1,
+                        "Reduce": 1
+                    }
+                }
+            },
+            "previous": {
+                "week_start": "2024-12-23",
+                "week_end": "2024-12-29",
+                "until_exclusive": "2024-12-25T12:30:00.000001+08:00",
+                "predates_account": false,
+                "total_runs": 2,
+                "runs_with_duration": 2,
+                "total_duration_seconds": 900,
+                "duration_status": "complete",
+                "average_duration_seconds": 450,
+                "longest_duration_seconds": 600,
+                "runs_with_hr": 2,
+                "average_hr_bpm": 130,
+                "active_days": 2,
+                "rated_runs": 2,
+                "intensity": {
+                    "Low": {
+                        "count": 1,
+                        "pct": 50
+                    },
+                    "Medium": {
+                        "count": 0,
+                        "pct": 0
+                    },
+                    "High": {
+                        "count": 1,
+                        "pct": 50
+                    }
+                },
+                "days": [
+                    {
+                        "date": "2024-12-23",
+                        "coverage": "full",
+                        "total_runs": 1,
+                        "runs_with_duration": 1,
+                        "total_duration_seconds": 300,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-12-24",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-12-25",
+                        "coverage": "partial",
+                        "total_runs": 1,
+                        "runs_with_duration": 1,
+                        "total_duration_seconds": 600,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-12-26",
+                        "coverage": "outside",
+                        "total_runs": null,
+                        "runs_with_duration": null,
+                        "total_duration_seconds": null,
+                        "duration_status": null
+                    },
+                    {
+                        "date": "2024-12-27",
+                        "coverage": "outside",
+                        "total_runs": null,
+                        "runs_with_duration": null,
+                        "total_duration_seconds": null,
+                        "duration_status": null
+                    },
+                    {
+                        "date": "2024-12-28",
+                        "coverage": "outside",
+                        "total_runs": null,
+                        "runs_with_duration": null,
+                        "total_duration_seconds": null,
+                        "duration_status": null
+                    },
+                    {
+                        "date": "2024-12-29",
+                        "coverage": "outside",
+                        "total_runs": null,
+                        "runs_with_duration": null,
+                        "total_duration_seconds": null,
+                        "duration_status": null
+                    }
+                ],
+                "recommendations": {
+                    "total": 0,
+                    "directions": {
+                        "Increase": 0,
+                        "Maintain": 0,
+                        "Reduce": 0
+                    }
+                }
+            },
+            "comparison": {
+                "total_runs": {
+                    "difference": 1,
+                    "change_pct": 50
+                },
+                "active_days": {
+                    "difference": 1,
+                    "change_pct": 50
+                },
+                "total_duration_seconds": {
+                    "difference": 900,
+                    "change_pct": 100
+                },
+                "average_duration_seconds": {
+                    "difference": 150,
+                    "change_pct": 33.333333333333336
+                },
+                "average_hr_bpm": {
+                    "difference": 10,
+                    "change_pct": 7.6923076923076925
+                },
+                "intensity": {
+                    "Low": {
+                        "difference": 1,
+                        "change_pct": 100,
+                        "percentage_points": 16.66666666666667,
+                        "share_change_pct": 33.33333333333334
+                    },
+                    "Medium": {
+                        "difference": 1,
+                        "change_pct": null,
+                        "percentage_points": 33.333333333333336,
+                        "share_change_pct": null
+                    },
+                    "High": {
+                        "difference": -1,
+                        "change_pct": -100,
+                        "percentage_points": -50,
+                        "share_change_pct": -100
+                    }
+                }
+            },
+            "insights": [
+                {
+                    "id": "active_days",
+                    "count": 3
+                },
+                {
+                    "id": "run_count_difference",
+                    "count": 1
+                },
+                {
+                    "id": "duration_change",
+                    "pct": 100
+                },
+                {
+                    "id": "longest_known_run",
+                    "seconds": 900
+                },
+                {
+                    "id": "rated_share",
+                    "level": "Low",
+                    "rated_runs": 3,
+                    "count": 2,
+                    "pct": 66.66666666666667
+                },
+                {
+                    "id": "rated_share",
+                    "level": "Medium",
+                    "rated_runs": 3,
+                    "count": 1,
+                    "pct": 33.333333333333336
+                }
+            ],
+            "latest_run": {
+                "id": "23",
+                "revision": 1,
+                "run_date": "2025-01-01",
+                "started_at": "2025-01-01T12:30:00.000000+08:00",
+                "source": "manual",
+                "sport_type": "running",
+                "review_status": "confirmed",
+                "duration_seconds": 900,
+                "exercise_intensity": "Low",
+                "average_heart_rate_bpm": 160
+            }
+        }
+    },
+    "complete_week": {
+        "data": {
+            "status": "available",
+            "timezone": "Asia/Kuala_Lumpur",
+            "computed_at": "2025-01-01T12:30:00.000000+08:00",
+            "partial_week": false,
+            "selected": {
+                "week_start": "2024-12-23",
+                "week_end": "2024-12-29",
+                "until_exclusive": "2024-12-30T00:00:00.000000+08:00",
+                "predates_account": false,
+                "total_runs": 4,
+                "runs_with_duration": 4,
+                "total_duration_seconds": 1200,
+                "duration_status": "complete",
+                "average_duration_seconds": 300,
+                "longest_duration_seconds": 600,
+                "runs_with_hr": 4,
+                "average_hr_bpm": 135,
+                "active_days": 3,
+                "rated_runs": 4,
+                "intensity": {
+                    "Low": {
+                        "count": 2,
+                        "pct": 50
+                    },
+                    "Medium": {
+                        "count": 1,
+                        "pct": 25
+                    },
+                    "High": {
+                        "count": 1,
+                        "pct": 25
+                    }
+                },
+                "days": [
+                    {
+                        "date": "2024-12-23",
+                        "coverage": "full",
+                        "total_runs": 1,
+                        "runs_with_duration": 1,
+                        "total_duration_seconds": 300,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-12-24",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-12-25",
+                        "coverage": "full",
+                        "total_runs": 2,
+                        "runs_with_duration": 2,
+                        "total_duration_seconds": 700,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-12-26",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-12-27",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-12-28",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-12-29",
+                        "coverage": "full",
+                        "total_runs": 1,
+                        "runs_with_duration": 1,
+                        "total_duration_seconds": 200,
+                        "duration_status": "complete"
+                    }
+                ],
+                "recommendations": {
+                    "total": 1,
+                    "directions": {
+                        "Increase": 1,
+                        "Maintain": 0,
+                        "Reduce": 0
+                    }
+                }
+            },
+            "previous": {
+                "week_start": "2024-12-16",
+                "week_end": "2024-12-22",
+                "until_exclusive": "2024-12-23T00:00:00.000000+08:00",
+                "predates_account": false,
+                "total_runs": 2,
+                "runs_with_duration": 2,
+                "total_duration_seconds": 600,
+                "duration_status": "complete",
+                "average_duration_seconds": 300,
+                "longest_duration_seconds": 480,
+                "runs_with_hr": 2,
+                "average_hr_bpm": 125,
+                "active_days": 2,
+                "rated_runs": 2,
+                "intensity": {
+                    "Low": {
+                        "count": 1,
+                        "pct": 50
+                    },
+                    "Medium": {
+                        "count": 1,
+                        "pct": 50
+                    },
+                    "High": {
+                        "count": 0,
+                        "pct": 0
+                    }
+                },
+                "days": [
+                    {
+                        "date": "2024-12-16",
+                        "coverage": "full",
+                        "total_runs": 1,
+                        "runs_with_duration": 1,
+                        "total_duration_seconds": 480,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-12-17",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-12-18",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-12-19",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-12-20",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-12-21",
+                        "coverage": "full",
+                        "total_runs": 0,
+                        "runs_with_duration": 0,
+                        "total_duration_seconds": 0,
+                        "duration_status": "complete"
+                    },
+                    {
+                        "date": "2024-12-22",
+                        "coverage": "full",
+                        "total_runs": 1,
+                        "runs_with_duration": 1,
+                        "total_duration_seconds": 120,
+                        "duration_status": "complete"
+                    }
+                ],
+                "recommendations": {
+                    "total": 0,
+                    "directions": {
+                        "Increase": 0,
+                        "Maintain": 0,
+                        "Reduce": 0
+                    }
+                }
+            },
+            "comparison": {
+                "total_runs": {
+                    "difference": 2,
+                    "change_pct": 100
+                },
+                "active_days": {
+                    "difference": 1,
+                    "change_pct": 50
+                },
+                "total_duration_seconds": {
+                    "difference": 600,
+                    "change_pct": 100
+                },
+                "average_duration_seconds": {
+                    "difference": 0,
+                    "change_pct": 0
+                },
+                "average_hr_bpm": {
+                    "difference": 10,
+                    "change_pct": 8
+                },
+                "intensity": {
+                    "Low": {
+                        "difference": 1,
+                        "change_pct": 100,
+                        "percentage_points": 0,
+                        "share_change_pct": 0
+                    },
+                    "Medium": {
+                        "difference": 0,
+                        "change_pct": 0,
+                        "percentage_points": -25,
+                        "share_change_pct": -50
+                    },
+                    "High": {
+                        "difference": 1,
+                        "change_pct": null,
+                        "percentage_points": 25,
+                        "share_change_pct": null
+                    }
+                }
+            },
+            "insights": [
+                {
+                    "id": "active_days",
+                    "count": 3
+                },
+                {
+                    "id": "run_count_difference",
+                    "count": 2
+                },
+                {
+                    "id": "duration_change",
+                    "pct": 100
+                },
+                {
+                    "id": "longest_known_run",
+                    "seconds": 600
+                },
+                {
+                    "id": "rated_share",
+                    "level": "Low",
+                    "rated_runs": 4,
+                    "count": 2,
+                    "pct": 50
+                },
+                {
+                    "id": "rated_share",
+                    "level": "Medium",
+                    "rated_runs": 4,
+                    "count": 1,
+                    "pct": 25
+                },
+                {
+                    "id": "rated_share",
+                    "level": "High",
+                    "rated_runs": 4,
+                    "count": 1,
+                    "pct": 25
+                }
+            ],
+            "latest_run": {
+                "id": "20",
+                "revision": 1,
+                "run_date": "2024-12-29",
+                "started_at": "2024-12-29T23:59:59.999999+08:00",
+                "source": "manual",
+                "sport_type": "running",
+                "review_status": "confirmed",
+                "duration_seconds": 200,
+                "exercise_intensity": "Low",
+                "average_heart_rate_bpm": 150
+            }
+        }
+    }
+}
